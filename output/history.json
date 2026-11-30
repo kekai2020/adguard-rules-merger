@@ -623,5 +623,30 @@
       "diff": 3e-06,
       "content_version": 0.669521
     }
+  },
+  {
+    "timestamp": "2026-11-30T06:49:28.555729+00:00",
+    "raw_count": 2814800,
+    "block_count": 2094754,
+    "allow_count": 320,
+    "total_count": 2095074,
+    "compression_pct": 25.6,
+    "elapsed_seconds": 68.903,
+    "sources_ok": 17,
+    "sources_total": 17,
+    "added": 0,
+    "removed": 0,
+    "stage_timings": {
+      "fetch": 15.935953,
+      "badfilter": 0.045857,
+      "aggregation": 3.290376,
+      "conflict": 0.92196,
+      "sort": 1.043106,
+      "rejudge": 7e-06,
+      "stats": 4.841396,
+      "audit": 42.10399,
+      "diff": 2e-06,
+      "content_version": 0.643247
+    }
   }
 ]
