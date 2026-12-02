@@ -1,51 +1,51 @@
 # AdGuard Rules Merger — 规则分析报告
 
-> 合并时间 2026-12-01 14:53:43 | 源：17/17 | 缓存命中：7
+> 合并时间 2026-12-02 20:36:21 | 源：17/17 | 缓存命中：5
 
 ## 一、概览
 
 | 指标 | 数值 |
 |------|------|
-| Block 规则 | 2,075,252 |
+| Block 规则 | 1,944,386 |
 | Allow 白名单 | 320 |
-| 纯去重率（去重阶段） | 23.5% |
-| 最终压缩（原始→输出） | 2,770,804 → 2,075,572（-25%） |
-| 聚合精简（净） | 44,251 |
+| 纯去重率（去重阶段） | 22.8% |
+| 最终压缩（原始→输出） | 2,569,194 → 1,944,706（-24%） |
+| 聚合精简（净） | 39,667 |
 | 冲突消解 | 0 |
 | 带 $ 修饰符规则数 | 5 |
-| 合并时间 | 2026-12-01 14:53:43 |
-| 总耗时 | 87.1s |
+| 合并时间 | 2026-12-02 20:36:21 |
+| 总耗时 | 63.2s |
 
 ### ⏱️ 各阶段执行耗时
 
 | 流水线阶段 | 耗时 | 占比 |
 |---|---:|---:|
-| 抓取/解析 | 17314.5 ms | 19.9% |
-| badfilter 取消 | 67.8 ms | 0.1% |
-| 聚合 | 3850.6 ms | 4.4% |
-| 冲突解析 | 1072.2 ms | 1.2% |
-| 排序 | 1250.6 ms | 1.4% |
-| 分类重判 | 6 µs | 0.0% |
-| 统计/贡献 | 5346.6 ms | 6.1% |
-| 白名单审计 | 57329.6 ms | 65.9% |
+| 抓取/解析 | 14674.1 ms | 23.3% |
+| badfilter 取消 | 41.9 ms | 0.1% |
+| 聚合 | 3091.1 ms | 4.9% |
+| 冲突解析 | 853.5 ms | 1.4% |
+| 排序 | 984.7 ms | 1.6% |
+| 分类重判 | 7 µs | 0.0% |
+| 统计/贡献 | 4314.3 ms | 6.8% |
+| 白名单审计 | 38543.6 ms | 61.1% |
 | 差异对比 | 3 µs | 0.0% |
-| 内容哈希 | 735.7 ms | 0.8% |
-| **合计** | **86967.5 ms** | **100.0%** |
+| 内容哈希 | 607.2 ms | 1.0% |
+| **合计** | **63110.6 ms** | **100.0%** |
 
 ### 执行摘要
 
-- 最终输出 **2,075,252** 条 Block + **320** 条 Allow（原始 2,770,804，压缩 **-25%**）
+- 最终输出 **1,944,386** 条 Block + **320** 条 Allow（原始 2,569,194，压缩 **-24%**）
 - 🔁 相对 diff：新增 0 / 移除 0 域名
 
 ## 二、优化流水线
 
 | 阶段 | 规则数 | 本阶段减少 |
 |------|--------|-----------|
-| 原始规则（Raw） | 2,770,804 | - |
-| 去重后（精确 646,212 / 规范化 4,442 / 正则 321） | 2,119,829 | -650,975 |
-| badfilter 取消后（被 $badfilter 取消） | 2,119,823 | -6 |
-| 聚合后（净：折叠 44,251） | 2,075,572 | -44,251 |
-| 冲突消解后（最终输出） | 2,075,572 | -0 |
+| 原始规则（Raw） | 2,569,194 | - |
+| 去重后（精确 581,112 / 规范化 3,382 / 正则 321） | 1,984,379 | -584,815 |
+| badfilter 取消后（被 $badfilter 取消） | 1,984,373 | -6 |
+| 聚合后（净：折叠 39,667） | 1,944,706 | -39,667 |
+| 冲突消解后（最终输出） | 1,944,706 | -0 |
 
 ## 三、规则类型与类别分布
 
@@ -53,7 +53,7 @@
 
 | 类型 | 数量 |
 |------|------|
-| 普通域名 | 2,074,893 |
+| 普通域名 | 1,944,027 |
 | 正则 | 605 |
 | IP 地址 | 74 |
 
@@ -61,10 +61,10 @@
 
 | 类别 | 数量 |
 |------|------|
-| 恶意 | 1,048,982 |
-| 其他 | 614,622 |
-| 广告 | 345,284 |
-| 钓鱼 | 65,808 |
+| 恶意 | 863,792 |
+| 其他 | 670,329 |
+| 广告 | 344,285 |
+| 钓鱼 | 65,424 |
 | 追踪 | 403 |
 | 挖矿 | 153 |
 
@@ -74,23 +74,23 @@
 
 | 源 | 原始规则 | 输出覆盖 | 覆盖率 | 独占规则 | 与他源共享 | 独占率 |
 |------|---------|---------|--------|---------|-----------|--------|
-| HaGeZi's Threat Intelligence Feeds | 1,048,877 | 1,047,739 | 99.9% | 848,363 | 199,376 | 81.0% |
-| HaGeZi's Gambling Blocklist | 693,992 | 693,939 | 100.0% | 613,285 | 80,654 | 88.4% |
-| HaGeZi's Ultimate Blocklist | 275,483 | 268,319 | 97.4% | 127,360 | 140,959 | 47.5% |
-| Phishing Army | 146,961 | 122,430 | 83.3% | 53,758 | 68,672 | 43.9% |
-| CHN: AdRules DNS List | 219,878 | 215,738 | 98.1% | 11,422 | 204,316 | 5.3% |
-| CHN: anti-AD | 100,006 | 99,301 | 99.3% | 7,900 | 91,401 | 8.0% |
-| AdGuard DNS filter | 198,940 | 196,353 | 98.7% | 5,139 | 191,214 | 2.6% |
-| Phishing URL Blocklist (PhishTank and OpenPhish) | 15,936 | 14,867 | 93.3% | 2,208 | 12,659 | 14.9% |
-| ShadowWhisperer's Dating List | 1,438 | 1,438 | 100.0% | 1,337 | 101 | 93.0% |
-| Malicious URL Blocklist (URLHaus) | 2,293 | 2,189 | 95.5% | 926 | 1,263 | 42.3% |
-| Stalkerware Indicators List | 929 | 488 | 52.5% | 202 | 286 | 41.4% |
+| HaGeZi's Threat Intelligence Feeds | 863,720 | 862,548 | 99.9% | 729,135 | 133,413 | 84.5% |
+| HaGeZi's Gambling Blocklist | 683,245 | 683,232 | 100.0% | 668,994 | 14,238 | 97.9% |
+| HaGeZi's Ultimate Blocklist | 268,796 | 266,295 | 99.1% | 126,851 | 139,444 | 47.6% |
+| Phishing Army | 146,831 | 122,040 | 83.1% | 53,681 | 68,359 | 44.0% |
+| CHN: AdRules DNS List | 220,284 | 216,147 | 98.1% | 11,522 | 204,625 | 5.3% |
+| CHN: anti-AD | 100,028 | 99,323 | 99.3% | 7,471 | 91,852 | 7.5% |
+| AdGuard DNS filter | 199,387 | 196,803 | 98.7% | 5,196 | 191,607 | 2.6% |
+| Phishing URL Blocklist (PhishTank and OpenPhish) | 15,929 | 14,845 | 93.2% | 2,148 | 12,697 | 14.5% |
+| ShadowWhisperer's Dating List | 1,438 | 1,438 | 100.0% | 1,335 | 103 | 92.8% |
+| Malicious URL Blocklist (URLHaus) | 2,297 | 2,192 | 95.4% | 826 | 1,366 | 37.7% |
+| Stalkerware Indicators List | 929 | 484 | 52.1% | 204 | 280 | 42.1% |
 | HaGeZi's DNS Rebind Protection | 74 | 74 | 100.0% | 72 | 2 | 97.3% |
-| OISD Blocklist Small | 63,443 | 61,727 | 97.3% | 69 | 61,658 | 0.1% |
-| Scam Blocklist by DurableNapkin | 913 | 909 | 99.6% | 7 | 902 | 0.8% |
+| OISD Blocklist Small | 63,671 | 61,957 | 97.3% | 62 | 61,895 | 0.1% |
+| Scam Blocklist by DurableNapkin | 925 | 920 | 99.5% | 7 | 913 | 0.8% |
 | HaGeZi's Windows/Office Tracker Blocklist | 411 | 403 | 98.1% | 3 | 400 | 0.7% |
 | NoCoin Filter List | 312 | 269 | 86.2% | 3 | 266 | 1.1% |
-| AWAvenue Ads Rule | 918 | 749 | 81.6% | 0 | 749 | 0.0% |
+| AWAvenue Ads Rule | 917 | 748 | 81.6% | 0 | 748 | 0.0% |
 
 ## 五、源间重复矩阵（两两重复规则数 + 重复率）
 
@@ -98,20 +98,20 @@
 
 | # | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **1** | **1,047,739** | 🟩 79,432 (4.8%) | 🟩 63,481 (5.1%) | 🟩 21,172 (1.7%) | 🟩 19,528 (1.6%) | 🟩 59,035 (5.3%) | 🟩 17,287 (1.5%) | 🟩 19,548 (1.8%) | 🟩 3,467 (0.3%) | 🟩 1,172 (0.1%) | 🟩 19 (0.0%) | 🟩 838 (0.1%) | 🟩 13 (0.0%) | 🟩 274 (0.0%) | · | 🟩 115 (0.0%) | · |
-| **2** | 🟩 79,432 (4.8%) | **693,939** | 🟩 1,426 (0.1%) | 🟩 471 (0.1%) | 🟩 431 (0.0%) | 🟩 29 (0.0%) | 🟩 204 (0.0%) | 🟩 134 (0.0%) | 🟩 7 (0.0%) | 🟩 3 (0.0%) | · | 🟩 5 (0.0%) | · | · | · | · | · |
-| **3** | 🟩 63,481 (5.1%) | 🟩 1,426 (0.1%) | **268,319** | 🟨 84,202 (21.1%) | 🟨 80,497 (21.0%) | 🟩 7,128 (1.9%) | 🟨 62,443 (20.5%) | 🟨 56,156 (20.5%) | 🟩 2,579 (0.9%) | 🟩 593 (0.2%) | 🟩 85 (0.0%) | 🟩 379 (0.1%) | 🟩 729 (0.3%) | 🟩 73 (0.0%) | 🟩 397 (0.1%) | 🟩 137 (0.1%) | · |
-| **4** | 🟩 21,172 (1.7%) | 🟩 471 (0.1%) | 🟨 84,202 (21.1%) | **215,738** | 🟥 183,395 (80.2%) | 🟩 43 (0.0%) | 🟨 84,903 (36.9%) | 🟨 58,124 (26.5%) | 🟩 29 (0.0%) | 🟩 7 (0.0%) | 🟩 37 (0.0%) | 🟩 902 (0.4%) | 🟩 556 (0.3%) | 🟩 3 (0.0%) | 🟩 117 (0.1%) | 🟩 80 (0.0%) | · |
-| **5** | 🟩 19,528 (1.6%) | 🟩 431 (0.0%) | 🟨 80,497 (21.0%) | 🟥 183,395 (80.2%) | **196,353** | 🟩 22 (0.0%) | 🟨 75,143 (34.1%) | 🟨 57,575 (28.7%) | 🟩 25 (0.0%) | 🟩 4 (0.0%) | 🟩 32 (0.0%) | 🟩 23 (0.0%) | 🟩 247 (0.1%) | 🟩 2 (0.0%) | 🟩 26 (0.0%) | 🟩 42 (0.0%) | · |
-| **6** | 🟩 59,035 (5.3%) | 🟩 29 (0.0%) | 🟩 7,128 (1.9%) | 🟩 43 (0.0%) | 🟩 22 (0.0%) | **122,430** | 🟩 8 (0.0%) | 🟩 9 (0.0%) | 🟩 11,927 (9.5%) | 🟩 7 (0.0%) | · | 🟩 6 (0.0%) | · | · | · | · | · |
-| **7** | 🟩 17,287 (1.5%) | 🟩 204 (0.0%) | 🟨 62,443 (20.5%) | 🟨 84,903 (36.9%) | 🟨 75,143 (34.1%) | 🟩 8 (0.0%) | **99,301** | 🟨 40,622 (33.7%) | 🟩 23 (0.0%) | 🟩 523 (0.5%) | 🟩 25 (0.0%) | 🟩 9 (0.0%) | 🟩 715 (0.7%) | 🟩 5 (0.0%) | 🟩 69 (0.1%) | 🟩 258 (0.3%) | · |
-| **8** | 🟩 19,548 (1.8%) | 🟩 134 (0.0%) | 🟨 56,156 (20.5%) | 🟨 58,124 (26.5%) | 🟨 57,575 (28.7%) | 🟩 9 (0.0%) | 🟨 40,622 (33.7%) | **61,727** | 🟩 12 (0.0%) | 🟩 5 (0.0%) | 🟩 23 (0.0%) | 🟩 13 (0.0%) | 🟩 696 (1.1%) | 🟩 1 (0.0%) | 🟩 26 (0.0%) | 🟩 49 (0.1%) | · |
-| **9** | 🟩 3,467 (0.3%) | 🟩 7 (0.0%) | 🟩 2,579 (0.9%) | 🟩 29 (0.0%) | 🟩 25 (0.0%) | 🟩 11,927 (9.5%) | 🟩 23 (0.0%) | 🟩 12 (0.0%) | **14,867** | 🟩 8 (0.0%) | · | 🟩 3 (0.0%) | 🟩 1 (0.0%) | 🟩 1 (0.0%) | · | 🟩 2 (0.0%) | · |
-| **10** | 🟩 1,172 (0.1%) | 🟩 3 (0.0%) | 🟩 593 (0.2%) | 🟩 7 (0.0%) | 🟩 4 (0.0%) | 🟩 7 (0.0%) | 🟩 523 (0.5%) | 🟩 5 (0.0%) | 🟩 8 (0.0%) | **2,189** | · | 🟩 1 (0.0%) | · | 🟩 1 (0.0%) | · | · | · |
-| **11** | 🟩 19 (0.0%) | · | 🟩 85 (0.0%) | 🟩 37 (0.0%) | 🟩 32 (0.0%) | · | 🟩 25 (0.0%) | 🟩 23 (0.0%) | · | · | **1,438** | 🟩 2 (0.1%) | · | · | · | · | · |
-| **12** | 🟩 838 (0.1%) | 🟩 5 (0.0%) | 🟩 379 (0.1%) | 🟩 902 (0.4%) | 🟩 23 (0.0%) | 🟩 6 (0.0%) | 🟩 9 (0.0%) | 🟩 13 (0.0%) | 🟩 3 (0.0%) | 🟩 1 (0.0%) | 🟩 2 (0.1%) | **909** | · | · | · | 🟩 1 (0.1%) | · |
-| **13** | 🟩 13 (0.0%) | · | 🟩 729 (0.3%) | 🟩 556 (0.3%) | 🟩 247 (0.1%) | · | 🟩 715 (0.7%) | 🟩 696 (1.1%) | 🟩 1 (0.0%) | · | · | · | **749** | 🟩 1 (0.1%) | 🟩 6 (0.5%) | · | · |
-| **14** | 🟩 274 (0.0%) | · | 🟩 73 (0.0%) | 🟩 3 (0.0%) | 🟩 2 (0.0%) | · | 🟩 5 (0.0%) | 🟩 1 (0.0%) | 🟩 1 (0.0%) | 🟩 1 (0.0%) | · | · | 🟩 1 (0.1%) | **488** | · | · | · |
+| **1** | **862,548** | 🟩 13,371 (0.9%) | 🟩 63,639 (6.0%) | 🟩 21,057 (2.0%) | 🟩 19,427 (1.9%) | 🟩 59,073 (6.4%) | 🟩 17,170 (1.8%) | 🟩 19,546 (2.2%) | 🟩 3,463 (0.4%) | 🟩 1,174 (0.1%) | 🟩 20 (0.0%) | 🟩 842 (0.1%) | 🟩 14 (0.0%) | 🟩 270 (0.0%) | · | 🟩 115 (0.0%) | · |
+| **2** | 🟩 13,371 (0.9%) | **683,232** | 🟩 980 (0.1%) | 🟩 375 (0.0%) | 🟩 317 (0.0%) | 🟩 24 (0.0%) | 🟩 132 (0.0%) | 🟩 66 (0.0%) | 🟩 5 (0.0%) | 🟩 2 (0.0%) | · | 🟩 3 (0.0%) | · | · | · | · | · |
+| **3** | 🟩 63,639 (6.0%) | 🟩 980 (0.1%) | **266,295** | 🟨 83,209 (20.8%) | 🟨 79,565 (20.7%) | 🟩 6,933 (1.8%) | 🟨 61,542 (20.2%) | 🟨 55,138 (20.2%) | 🟩 2,690 (1.0%) | 🟩 706 (0.3%) | 🟩 86 (0.0%) | 🟩 381 (0.1%) | 🟩 728 (0.3%) | 🟩 75 (0.0%) | 🟩 397 (0.1%) | 🟩 137 (0.1%) | · |
+| **4** | 🟩 21,057 (2.0%) | 🟩 375 (0.0%) | 🟨 83,209 (20.8%) | **216,147** | 🟥 183,776 (80.2%) | 🟩 46 (0.0%) | 🟨 85,811 (37.4%) | 🟨 58,327 (26.5%) | 🟩 30 (0.0%) | 🟩 7 (0.0%) | 🟩 37 (0.0%) | 🟩 913 (0.4%) | 🟩 555 (0.3%) | 🟩 3 (0.0%) | 🟩 117 (0.1%) | 🟩 80 (0.0%) | · |
+| **5** | 🟩 19,427 (1.9%) | 🟩 317 (0.0%) | 🟨 79,565 (20.7%) | 🟥 183,776 (80.2%) | **196,803** | 🟩 25 (0.0%) | 🟨 76,064 (34.6%) | 🟨 57,774 (28.7%) | 🟩 26 (0.0%) | 🟩 4 (0.0%) | 🟩 32 (0.0%) | 🟩 24 (0.0%) | 🟩 247 (0.1%) | 🟩 2 (0.0%) | 🟩 26 (0.0%) | 🟩 42 (0.0%) | · |
+| **6** | 🟩 59,073 (6.4%) | 🟩 24 (0.0%) | 🟩 6,933 (1.8%) | 🟩 46 (0.0%) | 🟩 25 (0.0%) | **122,040** | 🟩 11 (0.0%) | 🟩 10 (0.0%) | 🟩 11,874 (9.5%) | 🟩 8 (0.0%) | · | 🟩 7 (0.0%) | · | · | · | · | · |
+| **7** | 🟩 17,170 (1.8%) | 🟩 132 (0.0%) | 🟨 61,542 (20.2%) | 🟨 85,811 (37.4%) | 🟨 76,064 (34.6%) | 🟩 11 (0.0%) | **99,323** | 🟨 41,364 (34.5%) | 🟩 24 (0.0%) | 🟩 528 (0.5%) | 🟩 25 (0.0%) | 🟩 9 (0.0%) | 🟩 714 (0.7%) | 🟩 5 (0.0%) | 🟩 69 (0.1%) | 🟩 258 (0.3%) | · |
+| **8** | 🟩 19,546 (2.2%) | 🟩 66 (0.0%) | 🟨 55,138 (20.2%) | 🟨 58,327 (26.5%) | 🟨 57,774 (28.7%) | 🟩 10 (0.0%) | 🟨 41,364 (34.5%) | **61,957** | 🟩 13 (0.0%) | 🟩 5 (0.0%) | 🟩 23 (0.0%) | 🟩 13 (0.0%) | 🟩 695 (1.1%) | 🟩 1 (0.0%) | 🟩 26 (0.0%) | 🟩 49 (0.1%) | · |
+| **9** | 🟩 3,463 (0.4%) | 🟩 5 (0.0%) | 🟩 2,690 (1.0%) | 🟩 30 (0.0%) | 🟩 26 (0.0%) | 🟩 11,874 (9.5%) | 🟩 24 (0.0%) | 🟩 13 (0.0%) | **14,845** | 🟩 8 (0.0%) | · | 🟩 3 (0.0%) | 🟩 1 (0.0%) | 🟩 1 (0.0%) | · | 🟩 2 (0.0%) | · |
+| **10** | 🟩 1,174 (0.1%) | 🟩 2 (0.0%) | 🟩 706 (0.3%) | 🟩 7 (0.0%) | 🟩 4 (0.0%) | 🟩 8 (0.0%) | 🟩 528 (0.5%) | 🟩 5 (0.0%) | 🟩 8 (0.0%) | **2,192** | · | 🟩 1 (0.0%) | · | 🟩 1 (0.0%) | · | · | · |
+| **11** | 🟩 20 (0.0%) | · | 🟩 86 (0.0%) | 🟩 37 (0.0%) | 🟩 32 (0.0%) | · | 🟩 25 (0.0%) | 🟩 23 (0.0%) | · | · | **1,438** | 🟩 2 (0.1%) | · | · | · | · | · |
+| **12** | 🟩 842 (0.1%) | 🟩 3 (0.0%) | 🟩 381 (0.1%) | 🟩 913 (0.4%) | 🟩 24 (0.0%) | 🟩 7 (0.0%) | 🟩 9 (0.0%) | 🟩 13 (0.0%) | 🟩 3 (0.0%) | 🟩 1 (0.0%) | 🟩 2 (0.1%) | **920** | · | · | · | 🟩 1 (0.1%) | · |
+| **13** | 🟩 14 (0.0%) | · | 🟩 728 (0.3%) | 🟩 555 (0.3%) | 🟩 247 (0.1%) | · | 🟩 714 (0.7%) | 🟩 695 (1.1%) | 🟩 1 (0.0%) | · | · | · | **748** | 🟩 1 (0.1%) | 🟩 6 (0.5%) | · | · |
+| **14** | 🟩 270 (0.0%) | · | 🟩 75 (0.0%) | 🟩 3 (0.0%) | 🟩 2 (0.0%) | · | 🟩 5 (0.0%) | 🟩 1 (0.0%) | 🟩 1 (0.0%) | 🟩 1 (0.0%) | · | · | 🟩 1 (0.1%) | **484** | · | · | · |
 | **15** | · | · | 🟩 397 (0.1%) | 🟩 117 (0.1%) | 🟩 26 (0.0%) | · | 🟩 69 (0.1%) | 🟩 26 (0.0%) | · | · | · | · | 🟩 6 (0.5%) | · | **403** | · | · |
 | **16** | 🟩 115 (0.0%) | · | 🟩 137 (0.1%) | 🟩 80 (0.0%) | 🟩 42 (0.0%) | · | 🟩 258 (0.3%) | 🟩 49 (0.1%) | 🟩 2 (0.0%) | · | · | 🟩 1 (0.1%) | · | · | · | **269** | · |
 | **17** | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | **74** |
@@ -120,20 +120,20 @@
 
 | # | 源 | 输出覆盖 |
 |---|---|----------|
-| 1 | HaGeZi's Threat Intelligence Feeds | 1,047,739 |
-| 2 | HaGeZi's Gambling Blocklist | 693,939 |
-| 3 | HaGeZi's Ultimate Blocklist | 268,319 |
-| 4 | CHN: AdRules DNS List | 215,738 |
-| 5 | AdGuard DNS filter | 196,353 |
-| 6 | Phishing Army | 122,430 |
-| 7 | CHN: anti-AD | 99,301 |
-| 8 | OISD Blocklist Small | 61,727 |
-| 9 | Phishing URL Blocklist (PhishTank and OpenPhish) | 14,867 |
-| 10 | Malicious URL Blocklist (URLHaus) | 2,189 |
+| 1 | HaGeZi's Threat Intelligence Feeds | 862,548 |
+| 2 | HaGeZi's Gambling Blocklist | 683,232 |
+| 3 | HaGeZi's Ultimate Blocklist | 266,295 |
+| 4 | CHN: AdRules DNS List | 216,147 |
+| 5 | AdGuard DNS filter | 196,803 |
+| 6 | Phishing Army | 122,040 |
+| 7 | CHN: anti-AD | 99,323 |
+| 8 | OISD Blocklist Small | 61,957 |
+| 9 | Phishing URL Blocklist (PhishTank and OpenPhish) | 14,845 |
+| 10 | Malicious URL Blocklist (URLHaus) | 2,192 |
 | 11 | ShadowWhisperer's Dating List | 1,438 |
-| 12 | Scam Blocklist by DurableNapkin | 909 |
-| 13 | AWAvenue Ads Rule | 749 |
-| 14 | Stalkerware Indicators List | 488 |
+| 12 | Scam Blocklist by DurableNapkin | 920 |
+| 13 | AWAvenue Ads Rule | 748 |
+| 14 | Stalkerware Indicators List | 484 |
 | 15 | HaGeZi's Windows/Office Tracker Blocklist | 403 |
 | 16 | NoCoin Filter List | 269 |
 | 17 | HaGeZi's DNS Rebind Protection | 74 |
@@ -144,26 +144,26 @@
 
 | 源 A | 源 B | 共同规则数 | 重复率 | A 覆盖率 | B 覆盖率 |
 |------|------|-----------|--------|---------|---------|
-| AdGuard DNS filter | CHN: AdRules DNS List | 183,395 | 🟥 80.2% | 93.4% | 85.0% |
-| CHN: anti-AD | CHN: AdRules DNS List | 84,903 | 🟨 36.9% | 85.5% | 39.4% |
-| CHN: AdRules DNS List | HaGeZi's Ultimate Blocklist | 84,202 | 🟨 21.1% | 39.0% | 31.4% |
-| AdGuard DNS filter | HaGeZi's Ultimate Blocklist | 80,497 | 🟨 21.0% | 41.0% | 30.0% |
-| HaGeZi's Threat Intelligence Feeds | HaGeZi's Gambling Blocklist | 79,432 | 🟩 4.8% | 7.6% | 11.4% |
-| AdGuard DNS filter | CHN: anti-AD | 75,143 | 🟨 34.1% | 38.3% | 75.7% |
-| HaGeZi's Threat Intelligence Feeds | HaGeZi's Ultimate Blocklist | 63,481 | 🟩 5.1% | 6.1% | 23.7% |
-| CHN: anti-AD | HaGeZi's Ultimate Blocklist | 62,443 | 🟨 20.5% | 62.9% | 23.3% |
-| Phishing Army | HaGeZi's Threat Intelligence Feeds | 59,035 | 🟩 5.3% | 48.2% | 5.6% |
-| CHN: AdRules DNS List | OISD Blocklist Small | 58,124 | 🟨 26.5% | 26.9% | 94.2% |
-| AdGuard DNS filter | OISD Blocklist Small | 57,575 | 🟨 28.7% | 29.3% | 93.3% |
-| HaGeZi's Ultimate Blocklist | OISD Blocklist Small | 56,156 | 🟨 20.5% | 20.9% | 91.0% |
-| CHN: anti-AD | OISD Blocklist Small | 40,622 | 🟨 33.7% | 40.9% | 65.8% |
-| CHN: AdRules DNS List | HaGeZi's Threat Intelligence Feeds | 21,172 | 🟩 1.7% | 9.8% | 2.0% |
-| HaGeZi's Threat Intelligence Feeds | OISD Blocklist Small | 19,548 | 🟩 1.8% | 1.9% | 31.7% |
-| AdGuard DNS filter | HaGeZi's Threat Intelligence Feeds | 19,528 | 🟩 1.6% | 9.9% | 1.9% |
-| CHN: anti-AD | HaGeZi's Threat Intelligence Feeds | 17,287 | 🟩 1.5% | 17.4% | 1.6% |
-| Phishing Army | Phishing URL Blocklist (PhishTank and OpenPhish) | 11,927 | 🟩 9.5% | 9.7% | 80.2% |
-| Phishing Army | HaGeZi's Ultimate Blocklist | 7,128 | 🟩 1.9% | 5.8% | 2.7% |
-| Phishing URL Blocklist (PhishTank and OpenPhish) | HaGeZi's Threat Intelligence Feeds | 3,467 | 🟩 0.3% | 23.3% | 0.3% |
+| AdGuard DNS filter | CHN: AdRules DNS List | 183,776 | 🟥 80.2% | 93.4% | 85.0% |
+| CHN: anti-AD | CHN: AdRules DNS List | 85,811 | 🟨 37.4% | 86.4% | 39.7% |
+| CHN: AdRules DNS List | HaGeZi's Ultimate Blocklist | 83,209 | 🟨 20.8% | 38.5% | 31.2% |
+| AdGuard DNS filter | HaGeZi's Ultimate Blocklist | 79,565 | 🟨 20.7% | 40.4% | 29.9% |
+| AdGuard DNS filter | CHN: anti-AD | 76,064 | 🟨 34.6% | 38.6% | 76.6% |
+| HaGeZi's Threat Intelligence Feeds | HaGeZi's Ultimate Blocklist | 63,639 | 🟩 6.0% | 7.4% | 23.9% |
+| CHN: anti-AD | HaGeZi's Ultimate Blocklist | 61,542 | 🟨 20.2% | 62.0% | 23.1% |
+| Phishing Army | HaGeZi's Threat Intelligence Feeds | 59,073 | 🟩 6.4% | 48.4% | 6.8% |
+| CHN: AdRules DNS List | OISD Blocklist Small | 58,327 | 🟨 26.5% | 27.0% | 94.1% |
+| AdGuard DNS filter | OISD Blocklist Small | 57,774 | 🟨 28.7% | 29.4% | 93.2% |
+| HaGeZi's Ultimate Blocklist | OISD Blocklist Small | 55,138 | 🟨 20.2% | 20.7% | 89.0% |
+| CHN: anti-AD | OISD Blocklist Small | 41,364 | 🟨 34.5% | 41.6% | 66.8% |
+| CHN: AdRules DNS List | HaGeZi's Threat Intelligence Feeds | 21,057 | 🟩 2.0% | 9.7% | 2.4% |
+| HaGeZi's Threat Intelligence Feeds | OISD Blocklist Small | 19,546 | 🟩 2.2% | 2.3% | 31.5% |
+| AdGuard DNS filter | HaGeZi's Threat Intelligence Feeds | 19,427 | 🟩 1.9% | 9.9% | 2.3% |
+| CHN: anti-AD | HaGeZi's Threat Intelligence Feeds | 17,170 | 🟩 1.8% | 17.3% | 2.0% |
+| HaGeZi's Threat Intelligence Feeds | HaGeZi's Gambling Blocklist | 13,371 | 🟩 0.9% | 1.6% | 2.0% |
+| Phishing Army | Phishing URL Blocklist (PhishTank and OpenPhish) | 11,874 | 🟩 9.5% | 9.7% | 80.0% |
+| Phishing Army | HaGeZi's Ultimate Blocklist | 6,933 | 🟩 1.8% | 5.7% | 2.6% |
+| Phishing URL Blocklist (PhishTank and OpenPhish) | HaGeZi's Threat Intelligence Feeds | 3,463 | 🟩 0.4% | 23.3% | 0.4% |
 
 ## 六、各源自去重率
 
@@ -171,20 +171,20 @@
 
 | 源 | 原始规则 | 去重后有效 | 自去重率 |
 |------|---------|-----------|---------|
-| HaGeZi's Threat Intelligence Feeds | 1,048,877 | 1,047,739 | 0.1% |
-| HaGeZi's Gambling Blocklist | 693,992 | 693,939 | 0.0% |
-| HaGeZi's Ultimate Blocklist | 275,483 | 268,319 | 2.6% |
-| CHN: AdRules DNS List | 219,878 | 215,738 | 1.9% |
-| AdGuard DNS filter | 198,940 | 196,353 | 1.3% |
-| Phishing Army | 146,961 | 122,430 | 16.7% |
-| CHN: anti-AD | 100,006 | 99,301 | 0.7% |
-| OISD Blocklist Small | 63,443 | 61,727 | 2.7% |
-| Phishing URL Blocklist (PhishTank and OpenPhish) | 15,936 | 14,867 | 6.7% |
-| Malicious URL Blocklist (URLHaus) | 2,293 | 2,189 | 4.5% |
+| HaGeZi's Threat Intelligence Feeds | 863,720 | 862,548 | 0.1% |
+| HaGeZi's Gambling Blocklist | 683,245 | 683,232 | 0.0% |
+| HaGeZi's Ultimate Blocklist | 268,796 | 266,295 | 0.9% |
+| CHN: AdRules DNS List | 220,284 | 216,147 | 1.9% |
+| AdGuard DNS filter | 199,387 | 196,803 | 1.3% |
+| Phishing Army | 146,831 | 122,040 | 16.9% |
+| CHN: anti-AD | 100,028 | 99,323 | 0.7% |
+| OISD Blocklist Small | 63,671 | 61,957 | 2.7% |
+| Phishing URL Blocklist (PhishTank and OpenPhish) | 15,929 | 14,845 | 6.8% |
+| Malicious URL Blocklist (URLHaus) | 2,297 | 2,192 | 4.6% |
 | ShadowWhisperer's Dating List | 1,438 | 1,438 | 0.0% |
-| Scam Blocklist by DurableNapkin | 913 | 909 | 0.4% |
-| AWAvenue Ads Rule | 918 | 749 | 18.4% |
-| Stalkerware Indicators List | 929 | 488 | 47.5% |
+| Scam Blocklist by DurableNapkin | 925 | 920 | 0.5% |
+| AWAvenue Ads Rule | 917 | 748 | 18.4% |
+| Stalkerware Indicators List | 929 | 484 | 47.9% |
 | HaGeZi's Windows/Office Tracker Blocklist | 411 | 403 | 1.9% |
 | NoCoin Filter List | 312 | 269 | 13.8% |
 | HaGeZi's DNS Rebind Protection | 74 | 74 | 0.0% |
@@ -196,44 +196,44 @@
 | 域名 | 被拦规则 | 被拦来源 | 白名单规则 | 白名单来源 | 类型 |
 |------|---------|---------|-----------|-----------|------|
 | `js.monitor.azure.com` | `\|\|js.monitor.azure.com^` | HaGeZi's Windows/Office Tracker Blocklist | `@@\|\|js.monitor.azure.com^` | AdGuard DNS filter | 精确 |
-| `googleadservices.com` | `\|\|googleadservices.com^` | AWAvenue Ads Rule, OISD Blocklist Small, CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|googleadservices.com^` | AdGuard DNS filter | 精确 |
-| `proto2ad.durasite.net` | `\|\|proto2ad.durasite.net^` | OISD Blocklist Small, CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|proto2ad.durasite.net^` | AdGuard DNS filter | 精确 |
-| `adsterra.com` | `\|\|adsterra.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|adsterra.com^` | AdGuard DNS filter | 精确 |
+| `googleadservices.com` | `\|\|googleadservices.com^` | AWAvenue Ads Rule, CHN: anti-AD, AdGuard DNS filter, OISD Blocklist Small, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|googleadservices.com^` | AdGuard DNS filter | 精确 |
+| `adsterra.com` | `\|\|adsterra.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|adsterra.com^` | AdGuard DNS filter | 精确 |
 | `afi-b.com` | `\|\|afi-b.com^` | CHN: anti-AD, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|afi-b.com^` | AdGuard DNS filter | 精确 |
-| `awin1.com` | `\|\|awin1.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|awin1.com^` | AdGuard DNS filter | 精确 |
-| `analytics.cibc.com` | `\|\|analytics.cibc.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|analytics.cibc.com^` | AdGuard DNS filter | 精确 |
-| `om-ssl.consorsbank.de` | `\|\|om-ssl.consorsbank.de^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|om-ssl.consorsbank.de^` | AdGuard DNS filter | 精确 |
-| `data.digital.costco.ca` | `\|\|data.digital.costco.ca^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|data.digital.costco.ca^` | AdGuard DNS filter | 精确 |
-| `data.digital.costco.com` | `\|\|data.digital.costco.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|data.digital.costco.com^` | AdGuard DNS filter | 精确 |
-| `data.orders.costco.com` | `\|\|data.orders.costco.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|data.orders.costco.com^` | AdGuard DNS filter | 精确 |
-| `daraz.com` | `\|\|daraz.com^` | OISD Blocklist Small, CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|daraz.com^` | AdGuard DNS filter | 精确 |
-| `datadoghq-browser-agent.com` | `\|\|datadoghq-browser-agent.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|datadoghq-browser-agent.com^` | AdGuard DNS filter | 精确 |
-| `marketing.net.idealo-partner.com` | `\|\|marketing.net.idealo-partner.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|marketing.net.idealo-partner.com^` | AdGuard DNS filter | 精确 |
-| `jdoqocy.com` | `\|\|jdoqocy.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|jdoqocy.com^` | AdGuard DNS filter | 精确 |
-| `omsc.kpn.com` | `\|\|omsc.kpn.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|omsc.kpn.com^` | AdGuard DNS filter | 精确 |
+| `awin1.com` | `\|\|awin1.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|awin1.com^` | AdGuard DNS filter | 精确 |
+| `analytics.cibc.com` | `\|\|analytics.cibc.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|analytics.cibc.com^` | AdGuard DNS filter | 精确 |
+| `om-ssl.consorsbank.de` | `\|\|om-ssl.consorsbank.de^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|om-ssl.consorsbank.de^` | AdGuard DNS filter | 精确 |
+| `data.digital.costco.ca` | `\|\|data.digital.costco.ca^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|data.digital.costco.ca^` | AdGuard DNS filter | 精确 |
+| `data.digital.costco.com` | `\|\|data.digital.costco.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|data.digital.costco.com^` | AdGuard DNS filter | 精确 |
+| `data.orders.costco.com` | `\|\|data.orders.costco.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|data.orders.costco.com^` | AdGuard DNS filter | 精确 |
+| `daraz.com` | `\|\|daraz.com^` | CHN: anti-AD, AdGuard DNS filter, OISD Blocklist Small, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|daraz.com^` | AdGuard DNS filter | 精确 |
+| `datadoghq-browser-agent.com` | `\|\|datadoghq-browser-agent.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|datadoghq-browser-agent.com^` | AdGuard DNS filter | 精确 |
+| `proto2ad.durasite.net` | `\|\|proto2ad.durasite.net^` | CHN: anti-AD, AdGuard DNS filter, OISD Blocklist Small, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|proto2ad.durasite.net^` | AdGuard DNS filter | 精确 |
+| `marketing.net.idealo-partner.com` | `\|\|marketing.net.idealo-partner.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|marketing.net.idealo-partner.com^` | AdGuard DNS filter | 精确 |
+| `jdoqocy.com` | `\|\|jdoqocy.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|jdoqocy.com^` | AdGuard DNS filter | 精确 |
+| `omsc.kpn.com` | `\|\|omsc.kpn.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|omsc.kpn.com^` | AdGuard DNS filter | 精确 |
 | `torimochi.line-apps.com` | `\|\|torimochi.line-apps.com^` | CHN: anti-AD | `@@\|\|torimochi.line-apps.com^` | AdGuard DNS filter | 精确 |
 | `logentries.com` | `\|\|logentries.com^` | CHN: anti-AD, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|logentries.com^` | AdGuard DNS filter | 精确 |
-| `sedge.nfl.com` | `\|\|sedge.nfl.com^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|sedge.nfl.com^` | AdGuard DNS filter | 精确 |
+| `sedge.nfl.com` | `\|\|sedge.nfl.com^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|sedge.nfl.com^` | AdGuard DNS filter | 精确 |
 | `cmp.osano.com` | `\|\|cmp.osano.com^` | CHN: anti-AD, CHN: AdRules DNS List | `@@\|\|cmp.osano.com^` | AdGuard DNS filter | 精确 |
-| `data.promo.timhortons.ca` | `\|\|data.promo.timhortons.ca^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|data.promo.timhortons.ca^` | AdGuard DNS filter | 精确 |
-| `ad.10010.com` | `\|\|ad.10010.com^` | AWAvenue Ads Rule, OISD Blocklist Small, CHN: anti-AD, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|ad.10010.com^` | AdGuard DNS filter | 精确 |
-| `ad.ourgame.com` | `\|\|ad.ourgame.com^` | CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|ad.ourgame.com^` | AdGuard DNS filter | 精确 |
-| `belgium.wolterskluwer.com` | `\|\|belgium.wolterskluwer.com^` | CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|belgium.wolterskluwer.com^` | AdGuard DNS filter | 精确 |
-| `data.email.premierleague.com` | `\|\|data.email.premierleague.com^` | CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|data.email.premierleague.com^` | AdGuard DNS filter | 精确 |
-| `data.notify.macys.com` | `\|\|data.notify.macys.com^` | CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|data.notify.macys.com^` | AdGuard DNS filter | 精确 |
-| `data.orders.costco.ca` | `\|\|data.orders.costco.ca^` | CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|data.orders.costco.ca^` | AdGuard DNS filter | 精确 |
-| `ezodn.com` | `\|\|ezodn.com^` | OISD Blocklist Small, CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist, HaGeZi's Threat Intelligence Feeds | `@@\|\|ezodn.com^` | AdGuard DNS filter | 精确 |
-| `net.daraz.pk` | `\|\|net.daraz.pk^` | CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|daraz.pk^` | AdGuard DNS filter | 级联 |
-| `omniture.walmart.com` | `\|\|omniture.walmart.com^` | CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|omniture.walmart.com^` | AdGuard DNS filter | 精确 |
-| `sax.sina.com.cn` | `\|\|sax.sina.com.cn^` | OISD Blocklist Small, CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|sax.sina.com.cn^` | AdGuard DNS filter | 精确 |
-| `statcounter.com` | `\|\|statcounter.com^` | OISD Blocklist Small, CHN: anti-AD, CHN: AdRules DNS List, AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|statcounter.com^` | AdGuard DNS filter | 精确 |
-| `swasc.homedepot.com` | `\|\|swasc.homedepot.com^` | CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|swasc.homedepot.com^` | AdGuard DNS filter | 精确 |
-| `unsubscribe.email.premierleague.com` | `\|\|unsubscribe.email.premierleague.com^` | CHN: AdRules DNS List, AdGuard DNS filter | `@@\|\|unsubscribe.email.premierleague.com^` | AdGuard DNS filter | 精确 |
-| `wpad.www.tendawifi.com` | `\|\|wpad.www.tendawifi.com^` | CHN: AdRules DNS List | `@@\|\|tendawifi.com^` | HaGeZi's DNS Rebind Protection | 级联 |
+| `data.promo.timhortons.ca` | `\|\|data.promo.timhortons.ca^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|data.promo.timhortons.ca^` | AdGuard DNS filter | 精确 |
 | `hb.afl.rakuten.co.jp` | `\|\|hb.afl.rakuten.co.jp^` | AdGuard DNS filter | `@@\|\|hb.afl.rakuten.co.jp^` | AdGuard DNS filter | 精确 |
 | `app.appsflyer.com` | `\|\|app.appsflyer.com^` | AdGuard DNS filter, HaGeZi's Ultimate Blocklist | `@@\|\|app.appsflyer.com^` | AdGuard DNS filter | 精确 |
+| `ezodn.com` | `\|\|ezodn.com^` | AdGuard DNS filter, OISD Blocklist Small, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist, HaGeZi's Threat Intelligence Feeds | `@@\|\|ezodn.com^` | AdGuard DNS filter | 精确 |
+| `data.email.premierleague.com` | `\|\|data.email.premierleague.com^` | AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|data.email.premierleague.com^` | AdGuard DNS filter | 精确 |
+| `data.notify.macys.com` | `\|\|data.notify.macys.com^` | AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|data.notify.macys.com^` | AdGuard DNS filter | 精确 |
+| `data.orders.costco.ca` | `\|\|data.orders.costco.ca^` | AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|data.orders.costco.ca^` | AdGuard DNS filter | 精确 |
+| `unsubscribe.email.premierleague.com` | `\|\|unsubscribe.email.premierleague.com^` | AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|unsubscribe.email.premierleague.com^` | AdGuard DNS filter | 精确 |
+| `omniture.walmart.com` | `\|\|omniture.walmart.com^` | AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|omniture.walmart.com^` | AdGuard DNS filter | 精确 |
+| `swasc.homedepot.com` | `\|\|swasc.homedepot.com^` | AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|swasc.homedepot.com^` | AdGuard DNS filter | 精确 |
 | `tms.capitalone.com` | `\|\|tms.capitalone.com^` | AdGuard DNS filter | `@@\|\|tms.capitalone.com^` | AdGuard DNS filter | 精确 |
+| `net.daraz.pk` | `\|\|net.daraz.pk^` | CHN: anti-AD, AdGuard DNS filter, CHN: AdRules DNS List | `@@\|\|daraz.pk^` | AdGuard DNS filter | 级联 |
+| `belgium.wolterskluwer.com` | `\|\|belgium.wolterskluwer.com^` | AdGuard DNS filter, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|belgium.wolterskluwer.com^` | AdGuard DNS filter | 精确 |
 | `app.adjust.com` | `\|\|app.adjust.com^` | AdGuard DNS filter | `@@\|\|app.adjust.com^` | CHN: anti-AD, AdGuard DNS filter | 精确 |
+| `statcounter.com` | `\|\|statcounter.com^` | CHN: anti-AD, AdGuard DNS filter, OISD Blocklist Small, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|statcounter.com^` | AdGuard DNS filter | 精确 |
+| `ad.10010.com` | `\|\|ad.10010.com^` | AWAvenue Ads Rule, CHN: anti-AD, OISD Blocklist Small, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|ad.10010.com^` | AdGuard DNS filter | 精确 |
+| `ad.ourgame.com` | `\|\|ad.ourgame.com^` | CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|ad.ourgame.com^` | AdGuard DNS filter | 精确 |
+| `sax.sina.com.cn` | `\|\|sax.sina.com.cn^` | CHN: anti-AD, AdGuard DNS filter, OISD Blocklist Small, CHN: AdRules DNS List, HaGeZi's Ultimate Blocklist | `@@\|\|sax.sina.com.cn^` | AdGuard DNS filter | 精确 |
+| `wpad.www.tendawifi.com` | `\|\|wpad.www.tendawifi.com^` | CHN: AdRules DNS List | `@@\|\|tendawifi.com^` | HaGeZi's DNS Rebind Protection | 级联 |
 | `autocomplete.clearbit.com` | `\|\|autocomplete.clearbit.com^` | HaGeZi's Ultimate Blocklist | `@@\|\|autocomplete.clearbit.com^` | CHN: anti-AD | 精确 |
 | `aax-fe.amazon.co.jp` | `\|\|aax-fe.amazon.co.jp^` | HaGeZi's Ultimate Blocklist | `@@\|\|aax-fe.amazon.co.jp^` | AdGuard DNS filter | 精确 |
 | `ad.dogpile.com` | `\|\|ad.dogpile.com^` | HaGeZi's Ultimate Blocklist | `@@\|\|dogpile.com^` | AdGuard DNS filter | 级联 |
@@ -244,7 +244,7 @@
 | `log.miwifi.com` | `\|\|log.miwifi.com^` | HaGeZi's Ultimate Blocklist | `@@\|\|miwifi.com^` | HaGeZi's DNS Rebind Protection | 级联 |
 | `ads.privacy.qq.com` | `\|\|ads.privacy.qq.com^` | HaGeZi's Ultimate Blocklist | `@@\|\|ads.privacy.qq.com^` | CHN: anti-AD | 精确 |
 | `backscatterer.org` | `\|\|backscatterer.org^` | HaGeZi's Ultimate Blocklist | `@@\|\|backscatterer.org^` | HaGeZi's DNS Rebind Protection | 精确 |
-| `slm501y93viprep.dxcloud.episerver.net` | `\|\|slm501y93viprep.dxcloud.episerver.net^` | HaGeZi's Threat Intelligence Feeds | `@@\|\|dxcloud.episerver.net^` | CHN: anti-AD | 级联 |
+| `mailspike.net` | `\|\|mailspike.net^` | HaGeZi's Threat Intelligence Feeds | `@@\|\|mailspike.net^` | HaGeZi's DNS Rebind Protection | 精确 |
 
 ## 八、$ 修饰符分布
 
@@ -647,7 +647,7 @@
 
 | 规则类型 | 语法示例 | 状态 | 处理方式 | 数量 |
 |---------|---------|------|---------|------|
-| Block 域名 | `||example.com^` | ✅ 支持 | 核心输出 | 2,074,893 |
+| Block 域名 | `||example.com^` | ✅ 支持 | 核心输出 | 1,944,027 |
 | 通配符 | `||*.example.com^` | ✅ 支持 | 聚合覆盖子域 | 0 |
 | Allow 白名单 | `@@||example.com^` | ✅ 支持 | 分离到 whitelist.txt | 320 |
 | 正则 | `/ads.*/` | ✅ 保留 | 原样保留 | 605 |
@@ -662,34 +662,34 @@
 |------|--------|
 | fbcdn.net | 9,210 |
 | whatsapp.net | 5,603 |
-| hl.cn | 3,158 |
-| cloudfront.net | 2,602 |
-| wixstudio.com | 1,961 |
-| web.app | 1,951 |
-| pages.dev | 1,896 |
-| firebaseapp.com | 1,885 |
-| amazonaws.com | 1,560 |
-| run.app | 1,274 |
-| weebly.com | 1,094 |
-| r2.dev | 1,084 |
-| vercel.app | 977 |
-| edgeone.dev | 827 |
-| lovable.app | 758 |
-| co.com | 731 |
-| workers.dev | 615 |
-| googleapis.com | 555 |
-| ru.com | 456 |
-| biz.id | 453 |
+| hl.cn | 3,115 |
+| cloudfront.net | 2,550 |
+| wixstudio.com | 1,959 |
+| web.app | 1,952 |
+| pages.dev | 1,892 |
+| firebaseapp.com | 1,883 |
+| amazonaws.com | 1,598 |
+| run.app | 1,276 |
+| weebly.com | 1,083 |
+| r2.dev | 1,081 |
+| vercel.app | 968 |
+| lovable.app | 760 |
+| co.com | 692 |
+| workers.dev | 656 |
+| googleapis.com | 556 |
+| aws-prd.net | 447 |
+| appspot.com | 428 |
+| blogspot.com | 423 |
 
 ## 十二、性能与诊断
 
 | 指标 | 数值 |
 |------|------|
-| 总耗时 | 87.1s |
+| 总耗时 | 63.2s |
 | 源成功率 | 17/17 |
-| 缓存命中 | 7 |
-| 精确去重 | 646,212 |
-| 规范化去重 | 4,442 |
+| 缓存命中 | 5 |
+| 精确去重 | 581,112 |
+| 规范化去重 | 3,382 |
 | 正则去重 | 321 |
 | 质量过滤丢弃 | 39 |
 | 模式丢弃 | 0 |
@@ -701,4 +701,4 @@
 | 最短/最长域名 | 2 / 221 字符 |
 
 ---
-*AdGuard Rules Merger · 自动生成 · 2026-12-01*
+*AdGuard Rules Merger · 自动生成 · 2026-12-02*
