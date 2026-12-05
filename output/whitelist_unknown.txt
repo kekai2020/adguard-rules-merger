@@ -1,6 +1,7 @@
 ! Title: AdGuard Rules Merger — Whitelist (unknown)
-! Count: 3
-! Version: b25a103b25aa
+! Count: 4
+! Version: 6cdfd3a31959
 @@||mwlogin.net^
 @@||tplinkdeco.net^
 @@||tplinklogin.net^
+@@||track.rutarget.ru^

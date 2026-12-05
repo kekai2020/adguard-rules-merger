@@ -1,7 +1,7 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: c6180719b64b-mining
-! Rules: 153
+! Version: 7ff7c63c7c20-mining
+! Rules: 152
 !
 ||1q2w3.fun^
 ||aeros01.tk^
@@ -20,7 +20,6 @@
 ||bestcoinsignals.com^
 ||besti.ga^
 ||bestmobiworld.com^
-||bestsrv.de^
 ||bewaslac.com^
 ||biberukalap.com^
 ||bitcoin-cashcard.de^
