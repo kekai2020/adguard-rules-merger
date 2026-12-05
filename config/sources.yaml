@@ -78,12 +78,12 @@ whitelist_audit:
   concurrency: 20
   # Layer 1: DNS resolution (free, keyless)
   use_dns: true
-  # Optional DNS-over-HTTPS JSON resolver: NextDNS profile endpoint
-  # (https://dns.nextdns.io/<profile-id>). When set, NXDOMAIN/private-IP
-  # signals are read through this encrypted channel; any DoH failure
-  # automatically falls back to the system resolver (never blocks a check).
+  # Optional DNS-over-HTTPS JSON resolver (Google-style JSON API).
+  # AliDNS JSON endpoint; the RFC 8484 /dns-query path does not accept
+  # name=/type= GET queries and would fail every lookup.
   # Leave empty to use the system resolver only.
-  doh_endpoint: "https://dns.alidns.com/dns-query"
+  doh_endpoint: "https://dns.alidns.com/resolve"
+
   # Layer 2: Threat intelligence (free, keyless)
   use_urlhaus: true
   use_threatfox: true
