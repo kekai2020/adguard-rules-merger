@@ -1,7 +1,7 @@
 ! Title: Merged other filter
 ! Category: other
-! Version: 7ff7c63c7c20-other
-! Rules: 674537
+! Version: 3ffe0bc0ef52-other
+! Rules: 674536
 !
 ||0-10-7.casino^
 ||0-2-0-7.casino^
@@ -311567,7 +311567,6 @@
 ||fairspin6.com^
 ||fairspin7.com^
 ||fairspin77.com^
-||fairspincasino-ai.com^
 ||fairspincasino-au.org^
 ||fairspincasino-bet.com^
 ||fairspincasino-canada.com^
