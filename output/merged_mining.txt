@@ -1,7 +1,7 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: 3ffe0bc0ef52-mining
-! Rules: 152
+! Version: f26adffcec5b-mining
+! Rules: 153
 !
 ||1q2w3.fun^
 ||aeros01.tk^
@@ -38,6 +38,7 @@
 ||cloudcdn.gdn^
 ||cnhv.co^
 ||coinhiveproxy.com^
+||coinimp.com^
 ||coinimp.net^
 ||coinminingonline.com^
 ||coinpirate.cf^
