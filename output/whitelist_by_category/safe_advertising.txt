@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (safe / 广告/营销)
-! Count: 18
-! Version: 0722ac10d9af
+! Count: 23
+! Version: 020870403bc1
 @@||5471782.fls.doubleclick.net^
 @@||ads.adsterra.com^
 @@||ads.taboola.com^
@@ -17,5 +17,10 @@
 @@||googleadservices.com^
 @@||help-advertisers.adsterra.com^
 @@||img.ads.tvb.com^
+@@||nineto5mac-d.openx.net^
+@@||pagead.l.doubleclick.net^
+@@||partners.adsterra.com^
+@@||publishers.adsterra.com^
+@@||res.ads.nicovideo.jp^
 @@||tracker.eu.org^
 @@||www3.doubleclick.net^

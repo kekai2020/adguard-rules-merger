@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (safe / 联盟营销/跳转)
-! Count: 10
-! Version: 748d3dd09d28
+! Count: 15
+! Version: c28ed2f3c29a
 @@||aax-fe.amazon.co.jp^
 @@||affiliate.notion.so^
 @@||awin1.com^
@@ -10,4 +10,9 @@
 @@||click.trafficguard.ai^
 @@||click.virt.exacttarget.com^
 @@||go.redirectingat.com^
+@@||partner.everydays.de^
+@@||partner.o2online.de^
+@@||redir.tradedoubler.com^
+@@||redirect.appmetrica.yandex.com^
+@@||refer.discover.com^
 @@||track.webgains.com^

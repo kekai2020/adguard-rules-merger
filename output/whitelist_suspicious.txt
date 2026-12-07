@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (suspicious)
-! Count: 27
-! Version: a5110f51b3ce
+! Count: 31
+! Version: 8d16e4f3c95d
 @@||a.adwolf.ru^
 @@||ad.cityu.edu.hk^
 @@||ads.tdbank.com^
@@ -22,6 +22,10 @@
 @@||fritz.smartgateway^
 @@||guce.advertising.com^
 @@||mail.abusix.zone^
+@@||meizu.coapi.moji.com^
+@@||msirouter.login^
+@@||plex.direct^
+@@||router.asus.com^
 @@||speedport.ip^
 @@||sponsor.nitropay.com^
 @@||thumbnail.thench.net^
