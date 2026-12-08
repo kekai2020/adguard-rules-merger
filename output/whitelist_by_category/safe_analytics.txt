@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (safe / 分析/追踪)
-! Count: 12
-! Version: 4f7bd25879fa
+! Count: 13
+! Version: 1efa9f865cfe
 @@||analytics.amplitude.com^
 @@||analytics.cibc.com^
 @@||app.crazyegg.com^
@@ -13,3 +13,4 @@
 @@||stat.jseea.cn^
 @@||statcounter.com^
 @@||stats.uptimerobot.com^
+@@||track.rutarget.ru^

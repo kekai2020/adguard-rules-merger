@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (safe)
-! Count: 272
-! Version: 9fffdaee693b
+! Count: 273
+! Version: 70905f90997c
 @@||3gppnetwork.org^
 @@||5471782.fls.doubleclick.net^
 @@||79423.analytics.edgekey.net^
@@ -259,6 +259,7 @@
 @@||tplinkwifi.net^
 @@||tplogin.cn^
 @@||tr.rdrtr.com^
+@@||track.rutarget.ru^
 @@||track.webgains.com^
 @@||tracker.eu.org^
 @@||trk.ecomm.lenovo.com^
