@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (safe / 其他)
-! Count: 185
-! Version: 9ee1fb56a090
+! Count: 186
+! Version: 7e4612592f66
 @@||3gppnetwork.org^
 @@||a.sellpoint.net^
 @@||ac.ebis.ne.jp^
@@ -171,6 +171,7 @@
 @@||tor.dan.me.uk^
 @@||torexit.dan.me.uk^
 @@||torimochi.line-apps.com^
+@@||tourism.visitorlando.com^
 @@||tplinkap.net^
 @@||tplinkmodem.net^
 @@||tplinkplc.net^
