@@ -1,9 +1,10 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: 27466361d15f-mining
-! Rules: 156
+! Version: 6afe949b1dab-mining
+! Rules: 194
 !
 ||1q2w3.fun^
+||adless.io^
 ||aeros01.tk^
 ||aeros02.tk^
 ||aeros11.tk^
@@ -11,17 +12,20 @@
 ||animeteatr.ru^
 ||anybest.pw^
 ||ashgrrwt.click^
+||authedmine.eu^
 ||autologica.ga^
 ||axoncoho.tk^
 ||bablace.com^
 ||baiduccdn1.com^
 ||beeppool.org^
 ||berateveng.ru^
+||besocial.online^
 ||bestcoinsignals.com^
 ||besti.ga^
 ||bestmobiworld.com^
 ||bewaslac.com^
 ||biberukalap.com^
+||binarybusiness.de^
 ||bitcoin-cashcard.de^
 ||bitcoin-cashcard.eu^
 ||bitcoin-pay.eu^
@@ -32,10 +36,13 @@
 ||bmnr.pw^
 ||bmst.pw^
 ||brominer.com^
+||cashbeet.com^
 ||cfcdist.loan^
 ||clgserv.pro^
 ||cloud-miner.de^
+||cloud-miner.eu^
 ||cloudcdn.gdn^
+||cloudflane.com^
 ||cnhv.co^
 ||coinhiveproxy.com^
 ||coinimp.com^
@@ -43,6 +50,7 @@
 ||coinminingonline.com^
 ||coinpirate.cf^
 ||coinpot.co^
+||cryptaloot.pro^
 ||cryptobara.com^
 ||dark-utilities.me^
 ||dark-utilities.pw^
@@ -52,7 +60,9 @@
 ||de-nis-ner-mi-5.info^
 ||depttake.ga^
 ||devphp.org.ua^
+||drawpad.org^
 ||dronml.ml^
+||estream.xyz^
 ||eth-pocket.com^
 ||eth-pocket.de^
 ||eth-pocket.eu^
@@ -60,8 +70,10 @@
 ||ethereum-cashcard.eu^
 ||ethereum-pocket.de^
 ||ethereum-pocket.eu^
+||eucsoft.com^
 ||exdynsrv.com^
 ||f1tbit.com^
+||flashx.cc^
 ||flighty.win^
 ||flightzy.date^
 ||flightzy.win^
@@ -71,6 +83,7 @@
 ||g1thub.com^
 ||gasolina.ml^
 ||gay-hotvideo.net^
+||ghmproperties.com^
 ||goldoffer.online^
 ||gxbrowser.net^
 ||hashing.win^
@@ -78,6 +91,7 @@
 ||hide.ovh^
 ||hostingcloud.trade^
 ||hostingcloud.win^
+||hws.ru^
 ||igrid.org^
 ||ijfcm7bu6ocerxsfq56ka3dtdanunyp4ytwk745b54agtravj2wr2qqd.onion.pet^
 ||ininmacerad.pro^
@@ -87,6 +101,7 @@
 ||jqcdn03.herokuapp.com^
 ||jqcdn2.herokuapp.com^
 ||jquery-cdn.download^
+||jscoinminer.com^
 ||jshosting.party^
 ||jshosting.win^
 ||laserveradedomaina.com^
@@ -95,8 +110,10 @@
 ||machieved.com^
 ||mebablo.com^
 ||megabanners.cf^
+||mepirtedic.com^
 ||mi-de-ner-nis3.info^
 ||minemytraffic.com^
+||minerad.com^
 ||minero-proxy-01.now.sh^
 ||minero-proxy-02.now.sh^
 ||minero-proxy-03.now.sh^
@@ -109,34 +126,47 @@
 ||mxcdn1.now.sh^
 ||mxcdn2.now.sh^
 ||my.domain^
+||nablabee.com^
 ||nahnoji.cz^
 ||nametraff.com^
 ||nathetsof.com^
 ||nch-software.info^
+||nerohut.com^
 ||nexioniect.com^
+||nfwebminer.com^
 ||niematego.tk^
 ||nimiq.by^
 ||ninaning.com^
+||notmining.org^
 ||npcdn1.now.sh^
 ||nvidia-graphics.top^
 ||offerreality.com^
+||ogrid.org^
 ||okeyletsgo.ml^
+||pampopholf.com^
 ||panelsave.com^
 ||panger-top.click^
 ||party-vqgdyvoycc.now.sh^
+||pearno.com^
 ||pema.cl^
+||pertholin.com^
 ||pr0gram.org^
 ||proofly.win^
 ||rand.com.ru^
 ||renhertfo.com^
 ||roastedvolt.net^
+||salamantex.com^
 ||scaleway.ovh^
 ||serie-vostfr.com^
+||serv1swork.com^
 ||service4refresh.info^
+||shaferglazer.com^
+||silimbompom.com^
 ||statdynamic.com^
 ||staticsfs.host^
 ||statistic.date^
 ||stonecalcom.com^
+||str1kee.com^
 ||sunnimiq.cf^
 ||swiftmining.win^
 ||sxcdn02.now.sh^
@@ -144,18 +174,26 @@
 ||sxcdn4.now.sh^
 ||sxcdn5.herokuapp.com^
 ||sxcdn6.now.sh^
+||techniservinc.com^
+||tercabilis.info^
 ||terorie.com^
 ||thewhizmarketing.com^
+||thewise.com^
 ||to-support.me^
+||torrent.pw^
 ||uoldid.ru^
 ||vceilinichego.ru^
 ||videoplayer2.xyz^
+||vidzi.tv^
 ||vuryua.ru^
 ||webassembly.stream^
 ||webmine.cz^
 ||webmine.pro^
+||webmining.co^
 ||wordc.ga^
 ||wp-monero-miner.de^
 ||wpcdn1.herokuapp.com^
 ||xmr.cool^
+||zubovskaya-banya.ru^
+||zxnexus.com^
 ||zymerget.win^

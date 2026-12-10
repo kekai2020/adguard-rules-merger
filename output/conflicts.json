@@ -1,5 +1,19 @@
 [
   {
+    "domain": "js.monitor.azure.com",
+    "blocked_rule": "||js.monitor.azure.com^",
+    "blocked_category": "tracking",
+    "blocked_sources": [
+      "HaGeZi's Windows/Office Tracker Blocklist"
+    ],
+    "whitelist_rule": "@@||js.monitor.azure.com^",
+    "whitelist_sources": [
+      "AdGuard DNS filter"
+    ],
+    "conflict_type": "exact",
+    "action": "kept_block"
+  },
+  {
     "domain": "googleadservices.com",
     "blocked_rule": "||googleadservices.com^",
     "blocked_category": "ads",
@@ -7,9 +21,9 @@
       "AWAvenue Ads Rule",
       "OISD Blocklist Small",
       "AdGuard DNS filter",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: anti-AD",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||googleadservices.com^",
     "whitelist_sources": [
@@ -25,25 +39,11 @@
     "blocked_sources": [
       "OISD Blocklist Small",
       "AdGuard DNS filter",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: anti-AD",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||proto2ad.durasite.net^",
-    "whitelist_sources": [
-      "AdGuard DNS filter"
-    ],
-    "conflict_type": "exact",
-    "action": "kept_block"
-  },
-  {
-    "domain": "js.monitor.azure.com",
-    "blocked_rule": "||js.monitor.azure.com^",
-    "blocked_category": "tracking",
-    "blocked_sources": [
-      "HaGeZi's Windows/Office Tracker Blocklist"
-    ],
-    "whitelist_rule": "@@||js.monitor.azure.com^",
     "whitelist_sources": [
       "AdGuard DNS filter"
     ],
@@ -56,8 +56,8 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "AdGuard DNS filter",
-      "CHN: anti-AD",
-      "HaGeZi's Ultimate Blocklist"
+      "HaGeZi's Ultimate Blocklist",
+      "CHN: anti-AD"
     ],
     "whitelist_rule": "@@||afi-b.com^",
     "whitelist_sources": [
@@ -102,8 +102,8 @@
     "blocked_sources": [
       "OISD Blocklist Small",
       "AdGuard DNS filter",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "HaGeZi's Ultimate Blocklist",
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||ezodn.com^",
     "whitelist_sources": [
@@ -118,9 +118,9 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "AdGuard DNS filter",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: anti-AD",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||awin1.com^",
     "whitelist_sources": [
@@ -151,8 +151,8 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "AdGuard DNS filter",
-      "CHN: anti-AD",
-      "HaGeZi's Ultimate Blocklist"
+      "HaGeZi's Ultimate Blocklist",
+      "CHN: anti-AD"
     ],
     "whitelist_rule": "@@||logentries.com^",
     "whitelist_sources": [
@@ -416,9 +416,9 @@
     "blocked_sources": [
       "OISD Blocklist Small",
       "AdGuard DNS filter",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: anti-AD",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||daraz.com^",
     "whitelist_sources": [
@@ -465,8 +465,8 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "AdGuard DNS filter",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "HaGeZi's Ultimate Blocklist",
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||belgium.wolterskluwer.com^",
     "whitelist_sources": [
@@ -481,9 +481,9 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "AdGuard DNS filter",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: anti-AD",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||adsterra.com^",
     "whitelist_sources": [
@@ -514,9 +514,9 @@
     "blocked_sources": [
       "OISD Blocklist Small",
       "AdGuard DNS filter",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: anti-AD",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||statcounter.com^",
     "whitelist_sources": [
@@ -531,9 +531,9 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "AdGuard DNS filter",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: anti-AD",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||datadoghq-browser-agent.com^",
     "whitelist_sources": [
@@ -572,71 +572,6 @@
     "action": "kept_block"
   },
   {
-    "domain": "ad.10010.com",
-    "blocked_rule": "||ad.10010.com^",
-    "blocked_category": "ads",
-    "blocked_sources": [
-      "AWAvenue Ads Rule",
-      "OISD Blocklist Small",
-      "CHN: anti-AD",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
-    ],
-    "whitelist_rule": "@@||ad.10010.com^",
-    "whitelist_sources": [
-      "AdGuard DNS filter"
-    ],
-    "conflict_type": "exact",
-    "action": "kept_block"
-  },
-  {
-    "domain": "ad.ourgame.com",
-    "blocked_rule": "||ad.ourgame.com^",
-    "blocked_category": "ads",
-    "blocked_sources": [
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
-    ],
-    "whitelist_rule": "@@||ad.ourgame.com^",
-    "whitelist_sources": [
-      "AdGuard DNS filter"
-    ],
-    "conflict_type": "exact",
-    "action": "kept_block"
-  },
-  {
-    "domain": "sax.sina.com.cn",
-    "blocked_rule": "||sax.sina.com.cn^",
-    "blocked_category": "ads",
-    "blocked_sources": [
-      "OISD Blocklist Small",
-      "AdGuard DNS filter",
-      "CHN: anti-AD",
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
-    ],
-    "whitelist_rule": "@@||sax.sina.com.cn^",
-    "whitelist_sources": [
-      "AdGuard DNS filter"
-    ],
-    "conflict_type": "exact",
-    "action": "kept_block"
-  },
-  {
-    "domain": "wpad.www.tendawifi.com",
-    "blocked_rule": "||wpad.www.tendawifi.com^",
-    "blocked_category": "ads",
-    "blocked_sources": [
-      "CHN: AdRules DNS List"
-    ],
-    "whitelist_rule": "@@||tendawifi.com^",
-    "whitelist_sources": [
-      "HaGeZi's DNS Rebind Protection"
-    ],
-    "conflict_type": "cascade",
-    "action": "kept_block"
-  },
-  {
     "domain": "autocomplete.clearbit.com",
     "blocked_rule": "||autocomplete.clearbit.com^",
     "blocked_category": "ads",
@@ -658,6 +593,24 @@
       "HaGeZi's Ultimate Blocklist"
     ],
     "whitelist_rule": "@@||aax-fe.amazon.co.jp^",
+    "whitelist_sources": [
+      "AdGuard DNS filter"
+    ],
+    "conflict_type": "exact",
+    "action": "kept_block"
+  },
+  {
+    "domain": "sax.sina.com.cn",
+    "blocked_rule": "||sax.sina.com.cn^",
+    "blocked_category": "ads",
+    "blocked_sources": [
+      "OISD Blocklist Small",
+      "AdGuard DNS filter",
+      "HaGeZi's Ultimate Blocklist",
+      "CHN: anti-AD",
+      "CHN: AdRules DNS List"
+    ],
+    "whitelist_rule": "@@||sax.sina.com.cn^",
     "whitelist_sources": [
       "AdGuard DNS filter"
     ],
@@ -721,6 +674,21 @@
     "action": "kept_block"
   },
   {
+    "domain": "ad.ourgame.com",
+    "blocked_rule": "||ad.ourgame.com^",
+    "blocked_category": "ads",
+    "blocked_sources": [
+      "HaGeZi's Ultimate Blocklist",
+      "CHN: AdRules DNS List"
+    ],
+    "whitelist_rule": "@@||ad.ourgame.com^",
+    "whitelist_sources": [
+      "AdGuard DNS filter"
+    ],
+    "conflict_type": "exact",
+    "action": "kept_block"
+  },
+  {
     "domain": "ads.privacy.qq.com",
     "blocked_rule": "||ads.privacy.qq.com^",
     "blocked_category": "ads",
@@ -746,6 +714,38 @@
       "HaGeZi's DNS Rebind Protection"
     ],
     "conflict_type": "exact",
+    "action": "kept_block"
+  },
+  {
+    "domain": "ad.10010.com",
+    "blocked_rule": "||ad.10010.com^",
+    "blocked_category": "ads",
+    "blocked_sources": [
+      "AWAvenue Ads Rule",
+      "OISD Blocklist Small",
+      "HaGeZi's Ultimate Blocklist",
+      "CHN: anti-AD",
+      "CHN: AdRules DNS List"
+    ],
+    "whitelist_rule": "@@||ad.10010.com^",
+    "whitelist_sources": [
+      "AdGuard DNS filter"
+    ],
+    "conflict_type": "exact",
+    "action": "kept_block"
+  },
+  {
+    "domain": "wpad.www.tendawifi.com",
+    "blocked_rule": "||wpad.www.tendawifi.com^",
+    "blocked_category": "ads",
+    "blocked_sources": [
+      "CHN: AdRules DNS List"
+    ],
+    "whitelist_rule": "@@||tendawifi.com^",
+    "whitelist_sources": [
+      "HaGeZi's DNS Rebind Protection"
+    ],
+    "conflict_type": "cascade",
     "action": "kept_block"
   }
 ]
