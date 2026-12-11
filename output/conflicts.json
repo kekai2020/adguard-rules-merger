@@ -1,19 +1,5 @@
 [
   {
-    "domain": "js.monitor.azure.com",
-    "blocked_rule": "||js.monitor.azure.com^",
-    "blocked_category": "tracking",
-    "blocked_sources": [
-      "HaGeZi's Windows/Office Tracker Blocklist"
-    ],
-    "whitelist_rule": "@@||js.monitor.azure.com^",
-    "whitelist_sources": [
-      "AdGuard DNS filter"
-    ],
-    "conflict_type": "exact",
-    "action": "kept_block"
-  },
-  {
     "domain": "googleadservices.com",
     "blocked_rule": "||googleadservices.com^",
     "blocked_category": "ads",
@@ -26,6 +12,20 @@
       "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||googleadservices.com^",
+    "whitelist_sources": [
+      "AdGuard DNS filter"
+    ],
+    "conflict_type": "exact",
+    "action": "kept_block"
+  },
+  {
+    "domain": "js.monitor.azure.com",
+    "blocked_rule": "||js.monitor.azure.com^",
+    "blocked_category": "tracking",
+    "blocked_sources": [
+      "HaGeZi's Windows/Office Tracker Blocklist"
+    ],
+    "whitelist_rule": "@@||js.monitor.azure.com^",
     "whitelist_sources": [
       "AdGuard DNS filter"
     ],

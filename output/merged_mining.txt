@@ -1,7 +1,7 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: 6afe949b1dab-mining
-! Rules: 194
+! Version: 8312d3f20716-mining
+! Rules: 201
 !
 ||1q2w3.fun^
 ||adless.io^
@@ -12,6 +12,8 @@
 ||animeteatr.ru^
 ||anybest.pw^
 ||ashgrrwt.click^
+||authcaptcha.com^
+||authedmine.com^
 ||authedmine.eu^
 ||autologica.ga^
 ||axoncoho.tk^
@@ -44,12 +46,14 @@
 ||cloudcdn.gdn^
 ||cloudflane.com^
 ||cnhv.co^
+||coinblind.com^
 ||coinhiveproxy.com^
 ||coinimp.com^
 ||coinimp.net^
 ||coinminingonline.com^
 ||coinpirate.cf^
 ||coinpot.co^
+||coinrail.io^
 ||cryptaloot.pro^
 ||cryptobara.com^
 ||dark-utilities.me^
@@ -92,10 +96,12 @@
 ||hostingcloud.trade^
 ||hostingcloud.win^
 ||hws.ru^
+||icemining.ca^
 ||igrid.org^
 ||ijfcm7bu6ocerxsfq56ka3dtdanunyp4ytwk745b54agtravj2wr2qqd.onion.pet^
 ||ininmacerad.pro^
 ||intelserviceupdate.com^
+||inwemo.com^
 ||istlandoll.com^
 ||jqcdn01.herokuapp.com^
 ||jqcdn03.herokuapp.com^
@@ -189,6 +195,7 @@
 ||webassembly.stream^
 ||webmine.cz^
 ||webmine.pro^
+||webminepool.com^
 ||webmining.co^
 ||wordc.ga^
 ||wp-monero-miner.de^
