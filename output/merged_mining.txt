@@ -1,13 +1,14 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: 8312d3f20716-mining
-! Rules: 201
+! Version: 03300a628ecb-mining
+! Rules: 212
 !
 ||1q2w3.fun^
 ||adless.io^
 ||aeros01.tk^
 ||aeros02.tk^
 ||aeros11.tk^
+||analytics.blue^
 ||andlache.com^
 ||animeteatr.ru^
 ||anybest.pw^
@@ -44,13 +45,16 @@
 ||cloud-miner.de^
 ||cloud-miner.eu^
 ||cloudcdn.gdn^
+||cloudcoins.co^
 ||cloudflane.com^
 ||cnhv.co^
+||coin-have.com^
 ||coinblind.com^
 ||coinhiveproxy.com^
 ||coinimp.com^
 ||coinimp.net^
 ||coinminingonline.com^
+||coinnebula.com^
 ||coinpirate.cf^
 ||coinpot.co^
 ||coinrail.io^
@@ -107,6 +111,8 @@
 ||jqcdn03.herokuapp.com^
 ||jqcdn2.herokuapp.com^
 ||jquery-cdn.download^
+||jqwww.download^
+||jscdndel.com^
 ||jscoinminer.com^
 ||jshosting.party^
 ||jshosting.win^
@@ -152,8 +158,10 @@
 ||pampopholf.com^
 ||panelsave.com^
 ||panger-top.click^
+||papoto.com^
 ||party-vqgdyvoycc.now.sh^
 ||pearno.com^
+||pebx.pl^
 ||pema.cl^
 ||pertholin.com^
 ||pr0gram.org^
@@ -161,6 +169,7 @@
 ||rand.com.ru^
 ||renhertfo.com^
 ||roastedvolt.net^
+||rocks.io^
 ||salamantex.com^
 ||scaleway.ovh^
 ||serie-vostfr.com^
@@ -168,6 +177,7 @@
 ||service4refresh.info^
 ||shaferglazer.com^
 ||silimbompom.com^
+||sparechange.io^
 ||statdynamic.com^
 ||staticsfs.host^
 ||statistic.date^
@@ -191,6 +201,7 @@
 ||vceilinichego.ru^
 ||videoplayer2.xyz^
 ||vidzi.tv^
+||vkcdnservice.com^
 ||vuryua.ru^
 ||webassembly.stream^
 ||webmine.cz^

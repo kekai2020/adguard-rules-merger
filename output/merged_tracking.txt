@@ -1,7 +1,7 @@
 ! Title: Merged tracking filter
 ! Category: tracking
-! Version: 8312d3f20716-tracking
-! Rules: 398
+! Version: 03300a628ecb-tracking
+! Rules: 393
 !
 ||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
 ||a-ring-fallback.msedge.net^
@@ -145,7 +145,6 @@
 ||dual-s-ring.msedge.net^
 ||eaus2watcab01.blob.core.windows.net^
 ||eaus2watcab02.blob.core.windows.net^
-||ecs.nel.measure.office.net.homeonair.net^
 ||edgeoffer.microsoft.com^
 ||esc-visio-telemetry.officeapps.live.com^
 ||euc-excel-telemetry.officeapps.live.com^
@@ -167,7 +166,6 @@
 ||eventservice.trafficmanager.net^
 ||excel-telemetry.officeapps.live.com^
 ||excel-telemetry.wac.trafficmanager.net^
-||excelonline.nel.measure.office.net.homeonair.net^
 ||feedback.search.microsoft.com^
 ||ffc-excel-telemetry.officeapps.live.com^
 ||ffc-word-telemetry.officeapps.live.com^
@@ -188,7 +186,6 @@
 ||hme-live-loganalytics-namespace.servicebus.windows.net^
 ||hme-uat-loganalytics-namespace.servicebus.windows.net^
 ||i1.services.social.microsoft.com^
-||identity.nel.measure.office.net.intern.schreinereistumpf.de^
 ||ieonline.microsoft.com^
 ||in-asimov-leafs-events-data.trafficmanager.net^
 ||in.appcenter.ms^
@@ -215,12 +212,13 @@
 ||location.live.net^
 ||location.microsoft.com^
 ||logs.appsource.microsoft.com^
-||m365cdn.nel.measure.office.net.homeonair.net^
 ||measure.microsoft.com^
 ||measure.office.com^
 ||measure.office.com.akamaized.net^
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
+||measure.office.net.homeonair.net^
+||measure.office.net.intern.schreinereistumpf.de^
 ||mobileads.msn.com^
 ||mobileleads.msn.com^
 ||msads.net^
@@ -236,7 +234,6 @@
 ||oca.microsoft.com^
 ||office-events-data.trafficmanager.net^
 ||oms-analytics.trafficmanager.net^
-||onenoteonline.nel.measure.office.net.homeonair.net^
 ||outlookads.live.com^
 ||partnerfraudevents.trafficmanager.net^
 ||pgtbr1-excel-telemetry-vip.officeapps.live.com^
@@ -332,7 +329,6 @@
 ||sgtus1-excel-telemetry-vip.officeapps.live.com^
 ||sgtus1-powerpoint-telemetry-vip.officeapps.live.com^
 ||sgtus1-word-telemetry-vip.officeapps.live.com^
-||spo.nel.measure.office.net.homeonair.net^
 ||spynet2.microsoft.com^
 ||spynetalt.microsoft.com^
 ||srtb.msn.com^
@@ -351,7 +347,6 @@
 ||t-ring-trafficshield.msedge.net^
 ||t-ring.msedge.net^
 ||teams-events-data.trafficmanager.net^
-||teams.nel.measure.office.net.homeonair.net^
 ||telecommandsvc.microsoft.com^
 ||telem-edge.smartscreen.microsoft.com^
 ||telemetry-lcp.trafficmanager.net^
