@@ -1,10 +1,10 @@
 {
   "summary": {
     "total": 309,
-    "safe": 273,
+    "safe": 274,
     "suspicious": 31,
     "malicious": 0,
-    "unknown": 5,
+    "unknown": 4,
     "category_counts": {
       "advertising": 26,
       "analytics": 13,
@@ -19,7 +19,7 @@
     "by_rating": {
       "safe": {
         "advertising": 23,
-        "analytics": 12,
+        "analytics": 13,
         "cdn": 7,
         "microsoft_telemetry": 10,
         "affiliate": 15,
@@ -52,7 +52,7 @@
       },
       "unknown": {
         "advertising": 0,
-        "analytics": 1,
+        "analytics": 0,
         "cdn": 0,
         "microsoft_telemetry": 0,
         "affiliate": 0,
@@ -90,7 +90,7 @@
         "domain": "ad.cityu.edu.hk",
         "rating": "suspicious",
         "risk_score": 20,
-        "reason": "解析到私有/回环 IP: ['172.26.255.1', '172.26.255.2', '172.26.255.12', '172.26.255.11']"
+        "reason": "解析到私有/回环 IP: ['172.26.255.2', '172.26.255.1', '172.26.255.11', '172.26.255.12']"
       },
       {
         "domain": "dishy.starlink.com",
@@ -244,12 +244,12 @@
       "category": "other",
       "category_confidence": 0.0,
       "category_reason": "no match",
-      "reason": "解析到私有/回环 IP: ['172.26.255.1', '172.26.255.2', '172.26.255.12', '172.26.255.11']",
+      "reason": "解析到私有/回环 IP: ['172.26.255.2', '172.26.255.1', '172.26.255.11', '172.26.255.12']",
       "dns_ips": [
-        "172.26.255.1",
         "172.26.255.2",
-        "172.26.255.12",
-        "172.26.255.11"
+        "172.26.255.1",
+        "172.26.255.11",
+        "172.26.255.12"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -345,8 +345,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": null,
-      "rdap_registrar": null,
+      "rdap_domain_age_days": 12550,
+      "rdap_registrar": "CSC Corporate Domains, Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -478,7 +478,7 @@
       "category_reason": "no match",
       "reason": "拼写劫持仿冒品牌 stripe（编辑距离 1）",
       "dns_ips": [
-        "173.222.226.70"
+        "184.31.66.9"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -527,16 +527,12 @@
       "category_reason": "no match",
       "reason": "拼写劫持仿冒品牌 gmail（编辑距离 1）",
       "dns_ips": [
-        "63.140.36.154",
-        "63.140.37.53",
-        "63.140.37.201",
-        "63.140.37.149",
-        "63.140.37.237",
-        "63.140.37.172",
-        "63.140.37.45",
-        "63.140.36.144",
-        "63.140.37.254",
-        "63.140.36.253"
+        "66.117.20.178",
+        "66.117.20.168",
+        "66.117.20.131",
+        "66.117.20.252",
+        "66.117.20.101",
+        "66.117.20.212"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -727,17 +723,17 @@
       "reason": "拼写劫持仿冒品牌 gmail（编辑距离 1）",
       "dns_ips": [
         "104.17.72.206",
-        "104.17.71.206",
+        "104.17.74.206",
         "104.17.73.206",
         "104.17.70.206",
-        "104.17.74.206"
+        "104.17.71.206"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 6660,
-      "rdap_registrar": "MarkMonitor Inc.",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -758,7 +754,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -779,17 +775,17 @@
       "category_reason": "no match",
       "reason": "拼写劫持仿冒品牌 gmail（编辑距离 1）",
       "dns_ips": [
-        "52.85.132.83",
-        "52.85.132.39",
-        "52.85.132.121",
-        "52.85.132.99"
+        "18.238.55.61",
+        "18.238.55.66",
+        "18.238.55.8",
+        "18.238.55.81"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 5151,
-      "rdap_registrar": "Mesh Digital Limited",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -810,7 +806,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -835,8 +831,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 9819,
-      "rdap_registrar": "Owtanet Limited",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -884,8 +880,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 1056,
-      "rdap_registrar": "NameSilo, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -906,7 +902,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -1297,8 +1293,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 4356,
-      "rdap_registrar": "GoDaddy.com, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -1317,7 +1313,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -1563,16 +1559,12 @@
       "category_reason": "no match",
       "reason": "拼写劫持仿冒品牌 gmail（编辑距离 1）",
       "dns_ips": [
-        "63.140.37.172",
-        "63.140.36.212",
-        "63.140.37.149",
-        "63.140.37.201",
-        "63.140.37.53",
-        "63.140.36.154",
-        "63.140.36.253",
-        "63.140.37.254",
-        "63.140.36.144",
-        "63.140.37.45"
+        "66.117.20.168",
+        "66.117.20.131",
+        "66.117.20.252",
+        "66.117.20.101",
+        "66.117.20.212",
+        "66.117.20.178"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -1625,8 +1617,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 828,
-      "rdap_registrar": "NameSilo, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -1837,51 +1829,6 @@
       "ai_classified": false
     },
     {
-      "domain": "track.rutarget.ru",
-      "rule": "@@||track.rutarget.ru^",
-      "sources": [
-        "AdGuard DNS filter"
-      ],
-      "rating": "unknown",
-      "category": "analytics",
-      "category_confidence": 0.6,
-      "category_reason": "subdomain prefix: track",
-      "reason": "DNS 查询失败 (timeout)，但威胁情报无命中",
-      "dns_ips": [],
-      "dns_nxdomain": false,
-      "urlhaus_malicious": false,
-      "threatfox_malicious": false,
-      "rdap_new_domain": false,
-      "rdap_domain_age_days": null,
-      "rdap_registrar": null,
-      "scam_suspicious": false,
-      "scam_decision": null,
-      "scam_risk_score": 0,
-      "virustotal_malicious": false,
-      "virustotal_reputation": 0.0,
-      "dnsbl_listed": false,
-      "dnsbl_malicious": false,
-      "dnsbl_hits": [],
-      "risk_score": 0,
-      "heuristics_score": 0,
-      "heuristics_flags": [],
-      "homograph_is_typosquat": false,
-      "homograph_brand": null,
-      "homograph_distance": null,
-      "homograph_reasons": [],
-      "mxspf_has_mx": null,
-      "mxspf_has_spf": null,
-      "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
-      "gsb_malicious": false,
-      "phishtank_malicious": false,
-      "urlscan_malicious": false,
-      "crtsh_entries": [],
-      "recommendation": "review",
-      "recommendation_label": "建议复核",
-      "ai_classified": false
-    },
-    {
       "domain": "3gppnetwork.org",
       "rule": "@@||3gppnetwork.org^",
       "sources": [
@@ -1897,7 +1844,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 8978,
+      "rdap_domain_age_days": 8980,
       "rdap_registrar": "Network Solutions, LLC",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -1938,13 +1885,14 @@
       "category_reason": "registered domain match: doubleclick.net",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "142.251.216.38"
+        "142.251.167.149",
+        "142.251.167.148"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 11290,
+      "rdap_domain_age_days": 11291,
       "rdap_registrar": "MarkMonitor Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -1985,13 +1933,13 @@
       "category_reason": "registered domain match: edgekey.net",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "173.222.227.217"
+        "23.212.11.49"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 9202,
+      "rdap_domain_age_days": 9203,
       "rdap_registrar": "MarkMonitor Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2038,8 +1986,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": null,
-      "rdap_registrar": null,
+      "rdap_domain_age_days": 7918,
+      "rdap_registrar": "Amazon Registrar, Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -2058,7 +2006,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": true,
+      "mxspf_recycled_clue": false,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -2079,10 +2027,10 @@
       "category_reason": "registered domain match: amazon.co.jp",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.85.132.57",
-        "52.85.132.4",
-        "52.85.132.60",
-        "52.85.132.70"
+        "13.32.241.62",
+        "13.32.241.89",
+        "13.32.241.15",
+        "13.32.241.116"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -2184,7 +2132,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 1301,
+      "rdap_domain_age_days": 1302,
       "rdap_registrar": "GoDaddy.com, LLC",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2225,7 +2173,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "47.246.173.194"
+        "47.246.173.221"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -2272,7 +2220,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "47.246.173.69"
+        "47.246.174.137"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -2325,7 +2273,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 8623,
+      "rdap_domain_age_days": 8624,
       "rdap_registrar": "OVH sas",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2372,7 +2320,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 8398,
+      "rdap_domain_age_days": 8399,
       "rdap_registrar": "101domain GRS Limited",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2419,7 +2367,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 3357,
+      "rdap_domain_age_days": 3358,
       "rdap_registrar": "DNSPod, Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2466,8 +2414,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": null,
-      "rdap_registrar": null,
+      "rdap_domain_age_days": 7285,
+      "rdap_registrar": "Bizcn.com, Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -2486,7 +2434,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": true,
+      "mxspf_recycled_clue": false,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -2511,7 +2459,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 8234,
+      "rdap_domain_age_days": 8236,
       "rdap_registrar": "Xin Net Technology Corporation",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2558,7 +2506,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 11059,
+      "rdap_domain_age_days": 11060,
       "rdap_registrar": "Beijing Guokeyun Computing Technology Co., Ltd",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2603,7 +2551,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 11738,
+      "rdap_domain_age_days": 11739,
       "rdap_registrar": "MarkMonitor Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2651,7 +2599,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 10139,
+      "rdap_domain_age_days": 10140,
       "rdap_registrar": "HOSTINGER operations, UAB",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2692,14 +2640,14 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "157.185.179.12",
-        "157.185.179.197"
+        "163.171.140.79",
+        "138.113.159.20"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 9842,
+      "rdap_domain_age_days": 9843,
       "rdap_registrar": "Alibaba Cloud Computing (Beijing) Co., Ltd.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -2832,7 +2780,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "3.35.108.247",
+        "43.200.207.14",
         "3.35.107.253"
       ],
       "dns_nxdomain": false,
@@ -2880,14 +2828,14 @@
       "category_reason": "registered domain match: adsterra.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "172.240.127.234",
         "172.240.127.242",
-        "172.240.127.243",
+        "172.240.127.234",
+        "172.240.108.76",
         "172.240.108.68",
         "172.240.127.244",
         "172.240.253.132",
-        "172.240.108.76",
-        "172.240.108.84"
+        "172.240.108.84",
+        "172.240.127.243"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3076,8 +3024,8 @@
       "category_reason": "registered domain match: adsterra.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "104.18.3.227",
-        "104.18.2.227"
+        "104.18.2.227",
+        "104.18.3.227"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3172,7 +3120,7 @@
       "category_reason": "registered domain match: taobao.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "59.82.60.16"
+        "203.119.169.6"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3219,8 +3167,8 @@
       "category_reason": "subdomain prefix: affiliate",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "104.18.10.212",
-        "104.18.11.212"
+        "104.18.11.212",
+        "104.18.10.212"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3267,8 +3215,8 @@
       "category_reason": "registered domain match: adsterra.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "104.18.2.227",
-        "104.18.3.227"
+        "104.18.3.227",
+        "104.18.2.227"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3315,9 +3263,9 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "13.192.122.224",
+        "35.75.35.226",
         "54.249.235.88",
-        "35.75.35.226"
+        "13.192.122.224"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3364,11 +3312,11 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
+        "104.18.139.67",
         "104.18.141.67",
         "104.18.137.67",
-        "104.18.140.67",
-        "104.18.139.67",
-        "104.18.138.67"
+        "104.18.138.67",
+        "104.18.140.67"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3419,8 +3367,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": null,
-      "rdap_registrar": null,
+      "rdap_domain_age_days": 11450,
+      "rdap_registrar": "MarkMonitor Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -3467,8 +3415,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": null,
-      "rdap_registrar": null,
+      "rdap_domain_age_days": 11177,
+      "rdap_registrar": "MarkMonitor Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -3487,7 +3435,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": true,
+      "mxspf_recycled_clue": false,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -3508,16 +3456,12 @@
       "category_reason": "subdomain prefix: analytics",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.37.254",
-        "63.140.36.144",
-        "63.140.37.45",
-        "63.140.37.172",
-        "63.140.36.212",
-        "63.140.37.191",
-        "63.140.36.67",
-        "63.140.37.151",
-        "63.140.36.154",
-        "63.140.36.253"
+        "66.117.20.101",
+        "66.117.20.212",
+        "66.117.20.178",
+        "66.117.20.168",
+        "66.117.20.131",
+        "66.117.20.252"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3611,8 +3555,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.195.141.225",
-        "3.114.149.129"
+        "3.114.149.129",
+        "13.112.162.252"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3706,8 +3650,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "54.65.25.163",
-        "54.92.3.130"
+        "13.196.21.17",
+        "18.178.202.223"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3754,14 +3698,14 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "47.237.104.95",
-        "47.237.30.141",
         "47.237.17.53",
-        "47.236.60.94",
-        "47.236.25.189",
-        "47.237.187.122",
+        "47.237.30.141",
+        "47.237.104.95",
+        "47.237.141.145",
         "47.237.185.225",
-        "47.237.141.145"
+        "47.237.187.122",
+        "47.236.25.189",
+        "47.236.60.94"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -3908,8 +3852,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": null,
-      "rdap_registrar": null,
+      "rdap_domain_age_days": 7685,
+      "rdap_registrar": "eName Technology Co., Ltd.",
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -3928,7 +3872,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": true,
+      "mxspf_recycled_clue": false,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -3941,8 +3885,8 @@
       "domain": "app.adjust.com",
       "rule": "@@||app.adjust.com^",
       "sources": [
-        "AdGuard DNS filter",
-        "CHN: anti-AD"
+        "CHN: anti-AD",
+        "AdGuard DNS filter"
       ],
       "rating": "safe",
       "category": "other",
@@ -3950,10 +3894,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "185.151.204.7",
-        "185.151.204.10",
-        "185.151.204.12",
-        "185.151.204.11"
+        "185.151.204.14",
+        "185.151.204.11",
+        "185.151.204.8",
+        "185.151.204.13"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -4000,10 +3944,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.85.132.50",
-        "52.85.132.76",
-        "52.85.132.107",
-        "52.85.132.60"
+        "3.171.117.21",
+        "3.171.117.51",
+        "3.171.117.35",
+        "3.171.117.83"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -4098,14 +4042,14 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "150.171.113.36"
+        "150.171.114.145"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": null,
-      "rdap_registrar": null,
+      "rdap_domain_age_days": 6145,
+      "rdap_registrar": "Nom-iq Ltd. dba COM LAUDE",
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -4124,7 +4068,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": true,
+      "mxspf_recycled_clue": false,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -4237,10 +4181,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "18.238.96.27",
-        "18.238.96.112",
-        "18.238.96.17",
-        "18.238.96.16"
+        "18.238.55.39",
+        "18.238.55.20",
+        "18.238.55.12",
+        "18.238.55.55"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -4287,10 +4231,10 @@
       "category_reason": "registered domain match: awin1.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.85.132.47",
-        "52.85.132.112",
-        "52.85.132.93",
-        "52.85.132.37"
+        "13.224.202.103",
+        "13.224.202.94",
+        "13.224.202.115",
+        "13.224.202.61"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -4807,7 +4751,7 @@
       "category_reason": "registered domain match: office.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "150.171.109.151"
+        "150.171.109.114"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -4948,7 +4892,7 @@
       "category_reason": "subdomain prefix: cdn",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "38.32.110.58"
+        "143.244.50.84"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -5183,15 +5127,15 @@
       "category_reason": "registered domain match: newrelic.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
+        "18.188.220.94",
+        "3.140.6.109",
+        "18.220.230.11",
+        "3.130.130.93",
         "18.225.1.82",
         "3.22.141.214",
-        "3.140.6.109",
-        "3.130.130.93",
-        "18.188.220.94",
+        "3.21.88.73",
         "3.20.30.113",
-        "18.220.230.11",
-        "3.135.157.0",
-        "3.21.88.73"
+        "3.135.157.0"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -5238,8 +5182,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "104.18.4.234",
-        "104.18.5.234"
+        "104.18.5.234",
+        "104.18.4.234"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -5286,16 +5230,12 @@
       "category_reason": "registered domain match: 2o7.net",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.37.103",
-        "63.140.36.86",
-        "63.140.36.165",
-        "63.140.36.107",
-        "63.140.37.237",
-        "63.140.37.149",
-        "63.140.37.201",
-        "63.140.37.53",
-        "63.140.36.154",
-        "63.140.36.26"
+        "66.117.20.168",
+        "66.117.20.131",
+        "66.117.20.252",
+        "66.117.20.101",
+        "66.117.20.212",
+        "66.117.20.178"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -5485,8 +5425,8 @@
       "category_reason": "subdomain prefix: click",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "23.34.62.132",
-        "23.34.62.141"
+        "96.16.55.133",
+        "96.16.55.134"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -5627,7 +5567,7 @@
       "category_reason": "registered domain match: taobao.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "203.119.213.192"
+        "203.119.238.229"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -5768,10 +5708,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.88.139.59",
-        "100.20.140.210",
         "52.27.141.238",
-        "44.233.129.239"
+        "52.88.139.59",
+        "34.209.32.138",
+        "100.20.140.210"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -5865,7 +5805,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "35.186.221.74"
+        "203.114.55.135"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -5912,10 +5852,10 @@
       "category_reason": "registered domain match: inmobi.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "18.238.96.2",
-        "18.238.96.60",
-        "18.238.96.72",
-        "18.238.96.69"
+        "13.33.67.19",
+        "13.33.67.129",
+        "13.33.67.80",
+        "13.33.67.113"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -5962,10 +5902,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "18.238.109.65",
-        "18.238.109.59",
-        "18.238.109.37",
-        "18.238.109.126"
+        "13.33.67.43",
+        "13.33.67.62",
+        "13.33.67.97",
+        "13.33.67.93"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -6154,8 +6094,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "35.169.118.152",
-        "54.85.141.177"
+        "54.85.141.177",
+        "35.169.118.152"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -6391,10 +6331,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
+        "47.246.167.152",
         "47.246.174.148",
-        "47.246.167.168",
         "47.246.174.23",
-        "47.246.167.152"
+        "47.246.167.168"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -6441,16 +6381,16 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.37.103",
-        "63.140.36.86",
-        "63.140.36.165",
-        "63.140.36.107",
-        "63.140.37.237",
-        "63.140.37.149",
-        "63.140.37.201",
-        "63.140.37.142",
-        "63.140.36.210",
-        "63.140.36.26"
+        "63.140.37.238",
+        "63.140.37.151",
+        "63.140.36.67",
+        "63.140.37.191",
+        "63.140.36.212",
+        "63.140.37.172",
+        "63.140.37.45",
+        "63.140.36.144",
+        "63.140.37.254",
+        "63.140.37.246"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -6497,16 +6437,12 @@
       "category_reason": "registered domain match: costco.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.36.154",
-        "63.140.36.26",
-        "63.140.37.103",
-        "63.140.36.86",
-        "63.140.36.165",
-        "63.140.36.107",
-        "63.140.37.237",
-        "63.140.37.149",
-        "63.140.37.201",
-        "63.140.37.53"
+        "66.117.20.131",
+        "66.117.20.168",
+        "66.117.20.178",
+        "66.117.20.212",
+        "66.117.20.101",
+        "66.117.20.252"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -6553,16 +6489,16 @@
       "category_reason": "registered domain match: macys.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.36.107",
-        "63.140.37.237",
-        "63.140.37.149",
-        "63.140.37.201",
-        "63.140.37.53",
-        "63.140.36.154",
-        "63.140.36.253",
-        "63.140.37.254",
-        "63.140.36.144",
-        "63.140.36.165"
+        "63.140.37.172",
+        "63.140.36.210",
+        "63.140.37.142",
+        "63.140.36.131",
+        "63.140.37.246",
+        "63.140.37.238",
+        "63.140.37.151",
+        "63.140.36.67",
+        "63.140.37.191",
+        "63.140.36.212"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -6609,16 +6545,16 @@
       "category_reason": "subdomain prefix: orders",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.37.103",
-        "63.140.36.86",
-        "63.140.36.165",
-        "63.140.36.107",
         "63.140.37.238",
-        "63.140.37.246",
-        "63.140.36.131",
+        "63.140.37.151",
+        "63.140.36.67",
+        "63.140.37.191",
+        "63.140.36.212",
+        "63.140.37.172",
+        "63.140.37.45",
         "63.140.37.142",
-        "63.140.36.210",
-        "63.140.36.26"
+        "63.140.36.131",
+        "63.140.37.246"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -6665,16 +6601,12 @@
       "category_reason": "registered domain match: costco.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.37.53",
-        "63.140.36.154",
-        "63.140.36.253",
-        "63.140.37.103",
-        "63.140.36.86",
-        "63.140.36.165",
-        "63.140.36.107",
-        "63.140.37.237",
-        "63.140.37.149",
-        "63.140.37.201"
+        "66.117.20.178",
+        "66.117.20.168",
+        "66.117.20.131",
+        "66.117.20.252",
+        "66.117.20.101",
+        "66.117.20.212"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -6721,16 +6653,16 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.37.45",
-        "63.140.36.144",
         "63.140.37.254",
         "63.140.36.253",
-        "63.140.37.238",
-        "63.140.37.151",
-        "63.140.36.67",
-        "63.140.37.191",
+        "63.140.36.154",
+        "63.140.37.53",
+        "63.140.37.201",
+        "63.140.37.149",
         "63.140.36.212",
-        "63.140.37.172"
+        "63.140.37.172",
+        "63.140.37.45",
+        "63.140.36.144"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -7008,8 +6940,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "3.168.86.84",
         "3.168.86.55",
+        "3.168.86.84",
         "3.168.86.14",
         "3.168.86.80"
       ],
@@ -7148,7 +7080,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "35.244.218.227"
+        "35.227.225.220"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -7247,8 +7179,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 4312,
-      "rdap_registrar": "MarkMonitor Inc.",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -7288,15 +7220,15 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "172.67.142.121",
-        "104.21.87.79"
+        "104.21.87.79",
+        "172.67.142.121"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 2426,
-      "rdap_registrar": "eNom, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -7315,7 +7247,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -7342,8 +7274,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 6468,
-      "rdap_registrar": "eNom, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -7362,7 +7294,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -7383,15 +7315,15 @@
       "category_reason": "subdomain prefix: feed",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "172.67.169.6",
-        "104.21.27.59"
+        "104.21.27.59",
+        "172.67.169.6"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 4322,
-      "rdap_registrar": "Dynadot Inc",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -7410,7 +7342,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -7437,8 +7369,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 10170,
-      "rdap_registrar": "DNC Holdings, Inc.",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -7457,7 +7389,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -7470,8 +7402,8 @@
       "domain": "ftp.bmp.ovh",
       "rule": "@@||ftp.bmp.ovh^",
       "sources": [
-        "AdGuard DNS filter",
-        "CHN: anti-AD"
+        "CHN: anti-AD",
+        "AdGuard DNS filter"
       ],
       "rating": "safe",
       "category": "other",
@@ -7485,8 +7417,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 2942,
-      "rdap_registrar": "OVH",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -7505,7 +7437,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -7532,8 +7464,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 10131,
-      "rdap_registrar": "Xiamen 35.com Information Co., Ltd.",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -7552,7 +7484,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -7573,16 +7505,16 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "51.45.60.110",
-        "35.181.30.60",
-        "15.237.235.24"
+        "13.37.72.240",
+        "35.180.108.176",
+        "51.44.233.189"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 1690,
-      "rdap_registrar": "OVH",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -7601,7 +7533,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -7629,8 +7561,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 8286,
-      "rdap_registrar": "Amazon Registrar, Inc.",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -7649,7 +7581,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -7670,11 +7602,11 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.54.96.194",
+        "3.92.120.28",
         "34.237.219.119",
         "18.208.125.13",
-        "3.92.120.28",
-        "3.215.172.219"
+        "3.215.172.219",
+        "52.54.96.194"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -7816,10 +7748,7 @@
       "category_reason": "registered domain match: googleadservices.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "108.177.122.157",
-        "108.177.122.154",
-        "108.177.122.155",
-        "108.177.122.156"
+        "203.208.40.6"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -8007,8 +7936,8 @@
       "category_reason": "registered domain match: statcounter.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "104.20.23.96",
-        "172.66.169.241"
+        "172.66.169.241",
+        "104.20.23.96"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -8197,10 +8126,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "18.238.109.88",
-        "18.238.109.14",
-        "18.238.109.21",
-        "18.238.109.112"
+        "99.84.160.107",
+        "99.84.160.76",
+        "99.84.160.97",
+        "99.84.160.73"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -8294,7 +8223,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "54.194.112.22"
+        "54.220.239.58"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -8483,8 +8412,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "35.75.40.255",
-        "52.199.212.224"
+        "52.199.212.224",
+        "35.75.40.255"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -8578,7 +8507,7 @@
       "category_reason": "registered domain match: newrelic.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "162.247.243.20"
+        "162.247.241.2"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -8672,8 +8601,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "172.64.153.116",
-        "104.18.34.140"
+        "104.18.34.140",
+        "172.64.153.116"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -8720,8 +8649,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "192.0.0.170",
-        "192.0.0.171"
+        "192.0.0.171",
+        "192.0.0.170"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -8774,8 +8703,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 6468,
-      "rdap_registrar": "eNom, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -8794,7 +8723,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -8860,13 +8789,13 @@
       "category_reason": "registered domain match: azure.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "150.171.109.151"
+        "150.171.109.84"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 11738,
+      "rdap_domain_age_days": 11739,
       "rdap_registrar": "MarkMonitor Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -8999,10 +8928,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "3.167.99.127",
-        "3.167.99.88",
-        "3.167.99.10",
-        "3.167.99.53"
+        "13.224.202.20",
+        "13.224.202.123",
+        "13.224.202.64",
+        "13.224.202.23"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -9049,9 +8978,9 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
+        "107.20.71.201",
         "3.222.82.214",
-        "3.226.166.212",
-        "107.20.71.201"
+        "3.226.166.212"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -9145,8 +9074,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "104.21.43.85",
-        "172.67.176.249"
+        "172.67.176.249",
+        "104.21.43.85"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -9280,8 +9209,8 @@
       "domain": "log.mmstat.com",
       "rule": "@@||log.mmstat.com^",
       "sources": [
-        "AdGuard DNS filter",
-        "CHN: anti-AD"
+        "CHN: anti-AD",
+        "AdGuard DNS filter"
       ],
       "rating": "safe",
       "category": "cdn",
@@ -9289,7 +9218,7 @@
       "category_reason": "registered domain match: mmstat.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "140.205.151.6"
+        "140.205.151.4"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -9336,8 +9265,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "100.56.174.76",
-        "3.234.25.152"
+        "3.234.25.152",
+        "100.56.174.76"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -9384,7 +9313,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "46.4.94.80"
+        "46.4.94.81"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -9431,13 +9360,13 @@
       "category_reason": "registered domain match: edgekey.net",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "173.222.227.217"
+        "23.212.11.49"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 9202,
+      "rdap_domain_age_days": 9203,
       "rdap_registrar": "MarkMonitor Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -9662,8 +9591,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "47.236.153.203",
-        "47.245.120.226"
+        "47.245.120.226",
+        "47.236.153.203"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -9802,8 +9731,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.8.222.39",
-        "52.8.170.97"
+        "52.8.170.97",
+        "52.8.222.39"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -9895,8 +9824,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "35.180.240.3",
-        "35.181.223.98"
+        "15.224.231.79",
+        "13.37.22.47"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -9946,8 +9875,8 @@
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
         "44.252.140.241",
-        "44.224.241.37",
-        "44.254.33.215"
+        "44.254.33.215",
+        "44.224.241.37"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -10042,8 +9971,8 @@
       "category_reason": "registered domain match: openx.net",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "35.244.159.8",
-        "34.98.64.218"
+        "34.98.64.218",
+        "35.244.159.8"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -10285,7 +10214,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 11618,
+      "rdap_domain_age_days": 11619,
       "rdap_registrar": "Tucows Domains Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -10333,7 +10262,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 11360,
+      "rdap_domain_age_days": 11361,
       "rdap_registrar": "Tucows Domains Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -10374,15 +10303,15 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "172.66.3.33",
-        "162.159.143.37"
+        "162.159.143.37",
+        "172.66.3.33"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 9672,
-      "rdap_registrar": "GoDaddy.com, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -10401,7 +10330,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -10422,14 +10351,14 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "162.159.140.159",
-        "172.66.0.157"
+        "172.66.0.157",
+        "162.159.140.159"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 4353,
+      "rdap_domain_age_days": 4354,
       "rdap_registrar": "GoDaddy.com, LLC",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -10470,16 +10399,12 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.36.154",
-        "63.140.36.253",
-        "63.140.37.254",
-        "63.140.36.144",
-        "63.140.37.45",
-        "63.140.37.172",
-        "63.140.36.212",
-        "63.140.37.191",
-        "63.140.36.67",
-        "63.140.37.151"
+        "66.117.20.101",
+        "66.117.20.212",
+        "66.117.20.178",
+        "66.117.20.168",
+        "66.117.20.131",
+        "66.117.20.252"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -10526,16 +10451,12 @@
       "category_reason": "registered domain match: walmart.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.37.246",
-        "63.140.36.131",
-        "63.140.37.142",
-        "63.140.36.210",
-        "63.140.36.26",
-        "63.140.37.103",
-        "63.140.36.86",
-        "63.140.36.165",
-        "63.140.37.151",
-        "63.140.37.238"
+        "66.117.20.252",
+        "66.117.20.101",
+        "66.117.20.212",
+        "66.117.20.178",
+        "66.117.20.168",
+        "66.117.20.131"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -10582,23 +10503,19 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.36.67",
-        "63.140.37.151",
-        "63.140.37.238",
-        "63.140.37.246",
-        "63.140.36.131",
-        "63.140.37.142",
-        "63.140.36.210",
-        "63.140.37.172",
-        "63.140.36.212",
-        "63.140.37.191"
+        "66.117.20.212",
+        "66.117.20.178",
+        "66.117.20.168",
+        "66.117.20.131",
+        "66.117.20.252",
+        "66.117.20.101"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 11683,
-      "rdap_registrar": "Tucows Domains Inc.",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -10617,7 +10534,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -10638,15 +10555,15 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "156.146.53.32",
-        "156.146.53.36"
+        "156.146.53.36",
+        "156.146.53.33"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 4060,
-      "rdap_registrar": "Key-Systems, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -10665,7 +10582,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -10686,14 +10603,14 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "75.2.84.193",
-        "99.83.191.32"
+        "99.83.191.32",
+        "75.2.84.193"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 3861,
+      "rdap_domain_age_days": 3863,
       "rdap_registrar": "GoDaddy.com, LLC",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -10741,7 +10658,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 3861,
+      "rdap_domain_age_days": 3863,
       "rdap_registrar": "GoDaddy.com, LLC",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -10782,16 +10699,14 @@
       "category_reason": "registered domain match: doubleclick.net",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "173.194.219.156",
-        "173.194.219.157",
-        "173.194.219.155",
-        "173.194.219.154"
+        "64.233.188.156",
+        "64.233.188.154"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 11290,
+      "rdap_domain_age_days": 11291,
       "rdap_registrar": "MarkMonitor Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -10926,8 +10841,8 @@
       "category_reason": "registered domain match: adsterra.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "104.18.2.227",
-        "104.18.3.227"
+        "104.18.3.227",
+        "104.18.2.227"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -10980,7 +10895,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 10204,
+      "rdap_domain_age_days": 10205,
       "rdap_registrar": "MarkMonitor Information Technology (Shanghai) Co., Ltd.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -11027,7 +10942,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 3601,
+      "rdap_domain_age_days": 3602,
       "rdap_registrar": "Tucows Domains Inc.",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -11074,8 +10989,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 10364,
-      "rdap_registrar": "OnlineNIC, Inc.",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -11094,7 +11009,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -11121,8 +11036,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 9132,
-      "rdap_registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -11141,7 +11056,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -11168,8 +11083,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 9832,
-      "rdap_registrar": "Domain.com - Network Solutions, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -11188,7 +11103,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -11541,9 +11456,9 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "16.146.210.75",
-        "35.85.94.164",
-        "32.185.148.117"
+        "3.72.5.211",
+        "18.153.238.254",
+        "18.196.104.50"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -11590,9 +11505,9 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
+        "34.253.64.236",
         "40.180.19.190",
-        "54.74.231.29",
-        "34.253.64.236"
+        "54.74.231.29"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -11731,7 +11646,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "107.167.85.122"
+        "57.129.86.126"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -11872,10 +11787,10 @@
       "category_reason": "subdomain prefix: ads",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "18.238.109.82",
-        "18.238.109.119",
-        "18.238.109.14",
-        "18.238.109.24"
+        "18.238.49.35",
+        "18.238.49.84",
+        "18.238.49.83",
+        "18.238.49.26"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -11922,8 +11837,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "75.2.84.193",
-        "99.83.191.32"
+        "99.83.191.32",
+        "75.2.84.193"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -12065,8 +11980,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "54.72.38.68",
-        "54.154.84.182"
+        "54.72.138.141",
+        "54.72.12.198"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -12115,11 +12030,11 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "39.156.6.204",
-        "49.7.36.16",
-        "111.13.134.162",
         "106.63.15.30",
-        "202.108.6.95"
+        "202.108.6.95",
+        "111.13.134.162",
+        "49.7.36.16",
+        "39.156.6.204"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -12166,14 +12081,14 @@
       "category_reason": "registered domain match: demdex.net",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "44.227.197.19",
-        "16.146.200.204",
-        "54.244.253.116",
-        "52.12.77.100",
-        "35.81.222.190",
-        "44.232.231.193",
-        "34.210.59.175",
-        "35.85.103.1"
+        "34.237.152.19",
+        "32.200.72.205",
+        "52.21.125.3",
+        "3.208.182.24",
+        "18.211.8.222",
+        "54.209.109.47",
+        "184.197.181.207",
+        "54.208.186.242"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -12267,8 +12182,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "23.34.62.132",
-        "23.34.62.135"
+        "23.40.179.74",
+        "23.40.179.60"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -12315,16 +12230,12 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.37.246",
-        "63.140.36.131",
-        "63.140.37.142",
-        "63.140.36.210",
-        "63.140.37.172",
-        "63.140.36.212",
-        "63.140.37.191",
-        "63.140.36.67",
-        "63.140.37.151",
-        "63.140.37.238"
+        "66.117.20.131",
+        "66.117.20.252",
+        "66.117.20.101",
+        "66.117.20.212",
+        "66.117.20.178",
+        "66.117.20.168"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -12371,7 +12282,7 @@
       "category_reason": "registered domain match: microsoft.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "172.215.188.225"
+        "20.33.70.82"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -12746,8 +12657,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "129.213.77.43",
-        "129.213.199.43"
+        "129.213.199.43",
+        "129.213.77.43"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -12888,8 +12799,8 @@
       "category_reason": "subdomain prefix: stat",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "27.155.113.144",
-        "36.158.231.244"
+        "36.158.231.244",
+        "27.155.113.144"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13076,7 +12987,7 @@
       "category_reason": "registered domain match: live.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "20.245.250.193"
+        "168.62.216.242"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13123,11 +13034,11 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "37.59.195.0",
-        "5.135.121.144",
-        "178.33.196.208",
         "92.222.252.172",
-        "188.165.145.88"
+        "5.135.121.144",
+        "37.59.195.0",
+        "188.165.145.88",
+        "178.33.196.208"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13221,7 +13132,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "203.114.55.135"
+        "203.114.55.134"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13268,9 +13179,9 @@
       "category_reason": "registered domain match: surbl.org",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "5.161.243.38",
+        "167.235.149.163",
         "5.161.67.209",
-        "167.235.149.163"
+        "5.161.243.38"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13317,10 +13228,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.85.132.59",
-        "52.85.132.4",
-        "52.85.132.89",
-        "52.85.132.22"
+        "13.226.94.47",
+        "13.226.94.34",
+        "13.226.94.61",
+        "13.226.94.121"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13367,16 +13278,12 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "63.140.37.142",
-        "63.140.37.201",
-        "63.140.37.149",
-        "63.140.37.237",
-        "63.140.36.107",
-        "63.140.36.165",
-        "63.140.36.86",
-        "63.140.37.103",
-        "63.140.36.26",
-        "63.140.36.210"
+        "66.117.20.178",
+        "66.117.20.212",
+        "66.117.20.101",
+        "66.117.20.252",
+        "66.117.20.131",
+        "66.117.20.168"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13423,10 +13330,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "18.238.96.18",
-        "18.238.96.5",
-        "18.238.96.113",
-        "18.238.96.123"
+        "108.138.128.46",
+        "108.138.128.34",
+        "108.138.128.124",
+        "108.138.128.28"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13473,8 +13380,8 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "44.217.172.166",
-        "184.198.208.76"
+        "184.198.208.76",
+        "44.217.172.166"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13613,10 +13520,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.85.132.3",
-        "52.85.132.88",
-        "52.85.132.112",
-        "52.85.132.85"
+        "108.139.29.9",
+        "108.139.29.19",
+        "108.139.29.90",
+        "108.139.29.84"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13663,7 +13570,7 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.52.16.210"
+        "3.124.119.57"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -13937,10 +13844,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "18.238.96.83",
-        "18.238.96.57",
-        "18.238.96.126",
-        "18.238.96.116"
+        "13.35.107.21",
+        "13.35.107.39",
+        "13.35.107.42",
+        "13.35.107.50"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -14270,8 +14177,56 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.52.165.126",
-        "54.215.95.9"
+        "52.5.55.107",
+        "52.44.104.161",
+        "52.200.93.45"
+      ],
+      "dns_nxdomain": false,
+      "urlhaus_malicious": false,
+      "threatfox_malicious": false,
+      "rdap_new_domain": false,
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
+      "scam_suspicious": false,
+      "scam_decision": null,
+      "scam_risk_score": 0,
+      "virustotal_malicious": false,
+      "virustotal_reputation": 0.0,
+      "dnsbl_listed": false,
+      "dnsbl_malicious": false,
+      "dnsbl_hits": [],
+      "risk_score": 0,
+      "heuristics_score": 0,
+      "heuristics_flags": [],
+      "homograph_is_typosquat": false,
+      "homograph_brand": null,
+      "homograph_distance": null,
+      "homograph_reasons": [],
+      "mxspf_has_mx": null,
+      "mxspf_has_spf": null,
+      "mxspf_missing": false,
+      "mxspf_recycled_clue": true,
+      "gsb_malicious": false,
+      "phishtank_malicious": false,
+      "urlscan_malicious": false,
+      "crtsh_entries": [],
+      "recommendation": "keep",
+      "recommendation_label": "建议保留",
+      "ai_classified": false
+    },
+    {
+      "domain": "track.rutarget.ru",
+      "rule": "@@||track.rutarget.ru^",
+      "sources": [
+        "AdGuard DNS filter"
+      ],
+      "rating": "safe",
+      "category": "analytics",
+      "category_confidence": 0.6,
+      "category_reason": "subdomain prefix: track",
+      "reason": "DNS 正常解析，无威胁情报标记",
+      "dns_ips": [
+        "194.67.71.89"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -14318,10 +14273,10 @@
       "category_reason": "registered domain match: webgains.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "52.85.132.124",
-        "52.85.132.36",
-        "52.85.132.81",
-        "52.85.132.111"
+        "18.164.124.78",
+        "18.164.124.87",
+        "18.164.124.19",
+        "18.164.124.48"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -14462,9 +14417,9 @@
       "category_reason": "registered domain match: kuaishou.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "103.102.202.151",
-        "103.102.202.42",
         "103.102.202.74",
+        "103.102.202.42",
+        "103.102.202.151",
         "103.102.202.80"
       ],
       "dns_nxdomain": false,
@@ -14557,7 +14512,7 @@
       "category_reason": "registered domain match: taobao.com",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "47.246.136.224"
+        "47.246.136.222"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -14610,7 +14565,7 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 4221,
+      "rdap_domain_age_days": 4223,
       "rdap_registrar": "GoDaddy.com, LLC",
       "scam_suspicious": false,
       "scam_decision": null,
@@ -14657,8 +14612,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 7921,
-      "rdap_registrar": "GoDaddy.com, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -14677,7 +14632,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -14698,15 +14653,15 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "3.33.198.33",
-        "15.197.161.169"
+        "15.197.161.169",
+        "3.33.198.33"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 9531,
-      "rdap_registrar": "Go Daddy Domains Canada, Inc",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -14725,7 +14680,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -14752,8 +14707,8 @@
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 4479,
-      "rdap_registrar": "GoDaddy.com, LLC",
+      "rdap_domain_age_days": null,
+      "rdap_registrar": null,
       "scam_suspicious": false,
       "scam_decision": null,
       "scam_risk_score": 0,
@@ -14772,7 +14727,7 @@
       "mxspf_has_mx": null,
       "mxspf_has_spf": null,
       "mxspf_missing": false,
-      "mxspf_recycled_clue": false,
+      "mxspf_recycled_clue": true,
       "gsb_malicious": false,
       "phishtank_malicious": false,
       "urlscan_malicious": false,
@@ -14842,9 +14797,9 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "176.34.42.124",
+        "43.206.178.227",
         "54.65.140.128",
-        "43.206.178.227"
+        "176.34.42.124"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -14891,10 +14846,10 @@
       "category_reason": "no match",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "108.138.64.83",
-        "108.138.64.17",
-        "108.138.64.81",
-        "108.138.64.56"
+        "13.32.241.53",
+        "13.32.241.22",
+        "13.32.241.89",
+        "13.32.241.72"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
@@ -14941,13 +14896,18 @@
       "category_reason": "registered domain match: doubleclick.net",
       "reason": "DNS 正常解析，无威胁情报标记",
       "dns_ips": [
-        "142.251.35.78"
+        "108.177.97.138",
+        "108.177.97.102",
+        "108.177.97.139",
+        "108.177.97.100",
+        "108.177.97.113",
+        "108.177.97.101"
       ],
       "dns_nxdomain": false,
       "urlhaus_malicious": false,
       "threatfox_malicious": false,
       "rdap_new_domain": false,
-      "rdap_domain_age_days": 11290,
+      "rdap_domain_age_days": 11291,
       "rdap_registrar": "MarkMonitor Inc.",
       "scam_suspicious": false,
       "scam_decision": null,

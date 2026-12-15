@@ -1,7 +1,7 @@
 ! Title: Whitelist for Merged Rules
 ! Description: Allow rules separated from main filter
 ! Version: ec1e7721d86c
-! Generated: 2026-12-14T12:59:19.371413+00:00
+! Generated: 2026-12-15T18:48:20.799406+00:00
 ! Total allow rules: 321
 !
 @@/\.(gif|jpe?g|png|webp)#(\/?.+)?(\/(ad)s?\/|\/ad-)/

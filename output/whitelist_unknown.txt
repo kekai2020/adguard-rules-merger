@@ -1,8 +1,7 @@
 ! Title: AdGuard Rules Merger — Whitelist (unknown)
-! Count: 5
-! Version: 4991c2fa7a59
+! Count: 4
+! Version: 3bd6b5867d5c
 @@||hash.cymru.com^
 @@||mwlogin.net^
 @@||tplinkdeco.net^
 @@||tplinklogin.net^
-@@||track.rutarget.ru^
