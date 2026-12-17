@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (suspicious)
-! Count: 31
-! Version: 8d16e4f3c95d
+! Count: 32
+! Version: eae1bebe9400
 @@||a.adwolf.ru^
 @@||ad.cityu.edu.hk^
 @@||ads.tdbank.com^
@@ -30,5 +30,6 @@
 @@||sponsor.nitropay.com^
 @@||thumbnail.thench.net^
 @@||tlaol.com^
+@@||track.rutarget.ru^
 @@||unsubscribe.email.premierleague.com^
 @@||zyxel.box^
