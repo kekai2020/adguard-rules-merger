@@ -1,7 +1,7 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: 42c2ec3c1453-mining
-! Rules: 214
+! Version: d6a5a2d58122-mining
+! Rules: 213
 !
 ||1q2w3.fun^
 ||adless.io^
@@ -198,7 +198,6 @@
 ||thewise.com^
 ||to-support.me^
 ||torrent.pw^
-||tulip18.com^
 ||uoldid.ru^
 ||vceilinichego.ru^
 ||videoplayer2.xyz^

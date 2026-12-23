@@ -5,11 +5,11 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "AWAvenue Ads Rule",
-      "OISD Blocklist Small",
       "CHN: anti-AD",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
       "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "OISD Blocklist Small"
     ],
     "whitelist_rule": "@@||googleadservices.com^",
     "whitelist_sources": [
@@ -38,9 +38,9 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "CHN: anti-AD",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
-      "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "AdGuard DNS filter"
     ],
     "whitelist_rule": "@@||adsterra.com^",
     "whitelist_sources": [
@@ -55,8 +55,8 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "CHN: anti-AD",
-      "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "HaGeZi's Ultimate Blocklist",
+      "AdGuard DNS filter"
     ],
     "whitelist_rule": "@@||afi-b.com^",
     "whitelist_sources": [
@@ -71,9 +71,9 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "CHN: anti-AD",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
-      "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "AdGuard DNS filter"
     ],
     "whitelist_rule": "@@||awin1.com^",
     "whitelist_sources": [
@@ -167,11 +167,11 @@
     "blocked_rule": "||daraz.com^",
     "blocked_category": "ads",
     "blocked_sources": [
-      "OISD Blocklist Small",
       "CHN: anti-AD",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
       "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "OISD Blocklist Small"
     ],
     "whitelist_rule": "@@||daraz.com^",
     "whitelist_sources": [
@@ -186,9 +186,9 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "CHN: anti-AD",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
-      "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "AdGuard DNS filter"
     ],
     "whitelist_rule": "@@||datadoghq-browser-agent.com^",
     "whitelist_sources": [
@@ -202,11 +202,11 @@
     "blocked_rule": "||proto2ad.durasite.net^",
     "blocked_category": "ads",
     "blocked_sources": [
-      "OISD Blocklist Small",
       "CHN: anti-AD",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
       "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "OISD Blocklist Small"
     ],
     "whitelist_rule": "@@||proto2ad.durasite.net^",
     "whitelist_sources": [
@@ -283,8 +283,8 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "CHN: anti-AD",
-      "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "HaGeZi's Ultimate Blocklist",
+      "AdGuard DNS filter"
     ],
     "whitelist_rule": "@@||logentries.com^",
     "whitelist_sources": [
@@ -362,10 +362,10 @@
     "blocked_category": "ads",
     "blocked_sources": [
       "AWAvenue Ads Rule",
-      "OISD Blocklist Small",
       "CHN: anti-AD",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "OISD Blocklist Small"
     ],
     "whitelist_rule": "@@||ad.10010.com^",
     "whitelist_sources": [
@@ -379,8 +379,8 @@
     "blocked_rule": "||ad.ourgame.com^",
     "blocked_category": "ads",
     "blocked_sources": [
-      "CHN: AdRules DNS List",
-      "HaGeZi's Ultimate Blocklist"
+      "HaGeZi's Ultimate Blocklist",
+      "CHN: AdRules DNS List"
     ],
     "whitelist_rule": "@@||ad.ourgame.com^",
     "whitelist_sources": [
@@ -394,9 +394,9 @@
     "blocked_rule": "||belgium.wolterskluwer.com^",
     "blocked_category": "ads",
     "blocked_sources": [
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
-      "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "AdGuard DNS filter"
     ],
     "whitelist_rule": "@@||belgium.wolterskluwer.com^",
     "whitelist_sources": [
@@ -455,10 +455,10 @@
     "blocked_rule": "||ezodn.com^",
     "blocked_category": "ads",
     "blocked_sources": [
-      "OISD Blocklist Small",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
       "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "OISD Blocklist Small"
     ],
     "whitelist_rule": "@@||ezodn.com^",
     "whitelist_sources": [
@@ -503,11 +503,11 @@
     "blocked_rule": "||sax.sina.com.cn^",
     "blocked_category": "ads",
     "blocked_sources": [
-      "OISD Blocklist Small",
       "CHN: anti-AD",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
       "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "OISD Blocklist Small"
     ],
     "whitelist_rule": "@@||sax.sina.com.cn^",
     "whitelist_sources": [
@@ -521,11 +521,11 @@
     "blocked_rule": "||statcounter.com^",
     "blocked_category": "ads",
     "blocked_sources": [
-      "OISD Blocklist Small",
       "CHN: anti-AD",
+      "HaGeZi's Ultimate Blocklist",
       "CHN: AdRules DNS List",
       "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "OISD Blocklist Small"
     ],
     "whitelist_rule": "@@||statcounter.com^",
     "whitelist_sources": [
@@ -597,8 +597,8 @@
     "blocked_rule": "||app.appsflyer.com^",
     "blocked_category": "ads",
     "blocked_sources": [
-      "AdGuard DNS filter",
-      "HaGeZi's Ultimate Blocklist"
+      "HaGeZi's Ultimate Blocklist",
+      "AdGuard DNS filter"
     ],
     "whitelist_rule": "@@||app.appsflyer.com^",
     "whitelist_sources": [
