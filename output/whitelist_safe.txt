@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (safe)
 ! Count: 274
-! Version: 6cb0a62141a0
+! Version: 7920df13a19b
 @@||3gppnetwork.org^
 @@||5471782.fls.doubleclick.net^
 @@||79423.analytics.edgekey.net^
@@ -129,11 +129,11 @@
 @@||goto.walmart.com^
 @@||grp07.ias.rakuten.co.jp^
 @@||gs.statcounter.com^
-@@||hash.cymru.com^
 @@||hb.afl.rakuten.co.jp^
 @@||health.halodoc.com^
 @@||help-advertisers.adsterra.com^
 @@||hidive.com^
+@@||home.arpa^
 @@||home.focusatwill.com^
 @@||homeylocal.com^
 @@||hostkarma.junkemailfilter.com^
