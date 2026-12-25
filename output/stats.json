@@ -1,30 +1,30 @@
 {
   "version": "8.0.1",
-  "content_version": "adcc078bf060",
-  "generated_at": "2026-12-24T05:17:07.816114+00:00",
+  "content_version": "bcc5d3634df6",
+  "generated_at": "2026-12-25T04:59:58.344206+00:00",
   "sources": {
     "total": 17,
     "ok": 17,
-    "cached": 6,
+    "cached": 7,
     "failed": []
   },
   "rules": {
-    "before": 2684784,
-    "after": 2057956,
-    "block": 2057634,
+    "before": 2692343,
+    "after": 2066757,
+    "block": 2066435,
     "allow": 322,
-    "dedup_rate": 23.3
+    "dedup_rate": 23.2
   },
   "dedup": {
-    "exact_merged": 583802,
-    "normalized_merged": 2751,
+    "exact_merged": 582584,
+    "normalized_merged": 2871,
     "regex_merged": 321
   },
   "optimization": {
-    "exact_aggregated": 39946,
+    "exact_aggregated": 39802,
     "wildcard_aggregated": 2,
     "wildcard_promoted": 0,
-    "total_aggregated": 39948,
+    "total_aggregated": 39804,
     "conflict_resolved": 0,
     "whitelist_blocked": 0
   },
@@ -39,12 +39,12 @@
     "unrecognized_dropped": 114
   },
   "categories": {
-    "ads": 394792,
-    "malware": 873790,
+    "ads": 397016,
+    "malware": 872216,
     "tracking": 393,
-    "phishing": 67682,
+    "phishing": 68028,
     "mining": 214,
-    "other": 720763
+    "other": 728568
   },
   "modifier_stats": {
     "important": 5
@@ -54,7 +54,7 @@
       {
         "source_a": "AdGuard DNS filter",
         "source_b": "CHN: AdRules DNS List",
-        "overlap": 193650,
+        "overlap": 193948,
         "rate_a": 93.9,
         "rate_b": 85.6,
         "jaccard": 81.1
@@ -62,95 +62,95 @@
       {
         "source_a": "CHN: AdRules DNS List",
         "source_b": "HaGeZi's Ultimate Blocklist",
-        "overlap": 90928,
-        "rate_a": 40.2,
-        "rate_b": 31.3,
-        "jaccard": 21.3
+        "overlap": 90876,
+        "rate_a": 40.1,
+        "rate_b": 31.1,
+        "jaccard": 21.2
       },
       {
         "source_a": "CHN: anti-AD",
         "source_b": "CHN: AdRules DNS List",
         "overlap": 89585,
         "rate_a": 86.7,
-        "rate_b": 39.6,
+        "rate_b": 39.5,
         "jaccard": 37.3
       },
       {
         "source_a": "AdGuard DNS filter",
         "source_b": "HaGeZi's Ultimate Blocklist",
-        "overlap": 86054,
+        "overlap": 86205,
         "rate_a": 41.7,
-        "rate_b": 29.6,
+        "rate_b": 29.5,
         "jaccard": 20.9
       },
       {
         "source_a": "AdGuard DNS filter",
         "source_b": "CHN: anti-AD",
-        "overlap": 79655,
+        "overlap": 79654,
         "rate_a": 38.6,
         "rate_b": 77.1,
-        "jaccard": 34.7
+        "jaccard": 34.6
       },
       {
         "source_a": "CHN: AdRules DNS List",
         "source_b": "OISD Blocklist Small",
-        "overlap": 64989,
+        "overlap": 65120,
         "rate_a": 28.7,
-        "rate_b": 94.2,
-        "jaccard": 28.2
+        "rate_b": 94.5,
+        "jaccard": 28.3
       },
       {
         "source_a": "AdGuard DNS filter",
         "source_b": "OISD Blocklist Small",
-        "overlap": 64433,
+        "overlap": 64564,
         "rate_a": 31.3,
-        "rate_b": 93.4,
+        "rate_b": 93.7,
         "jaccard": 30.6
       },
       {
         "source_a": "CHN: anti-AD",
         "source_b": "HaGeZi's Ultimate Blocklist",
-        "overlap": 63902,
-        "rate_a": 61.9,
-        "rate_b": 22.0,
-        "jaccard": 19.3
+        "overlap": 63753,
+        "rate_a": 61.7,
+        "rate_b": 21.8,
+        "jaccard": 19.2
       },
       {
         "source_a": "HaGeZi's Ultimate Blocklist",
         "source_b": "OISD Blocklist Small",
-        "overlap": 60368,
-        "rate_a": 20.8,
+        "overlap": 60322,
+        "rate_a": 20.6,
         "rate_b": 87.5,
-        "jaccard": 20.2
+        "jaccard": 20.0
       },
       {
         "source_a": "Phishing Army",
         "source_b": "HaGeZi's Threat Intelligence Feeds",
-        "overlap": 58224,
-        "rate_a": 47.1,
-        "rate_b": 6.7,
-        "jaccard": 6.2
+        "overlap": 57224,
+        "rate_a": 46.6,
+        "rate_b": 6.6,
+        "jaccard": 6.1
       },
       {
         "source_a": "CHN: anti-AD",
         "source_b": "OISD Blocklist Small",
-        "overlap": 44385,
-        "rate_a": 43.0,
-        "rate_b": 64.4,
+        "overlap": 44342,
+        "rate_a": 42.9,
+        "rate_b": 64.3,
         "jaccard": 34.7
       },
       {
         "source_a": "HaGeZi's Threat Intelligence Feeds",
         "source_b": "HaGeZi's Ultimate Blocklist",
-        "overlap": 40920,
+        "overlap": 40717,
         "rate_a": 4.7,
-        "rate_b": 14.1,
+        "rate_b": 13.9,
         "jaccard": 3.6
       },
       {
         "source_a": "HaGeZi's Threat Intelligence Feeds",
         "source_b": "HaGeZi's Gambling Blocklist",
-        "overlap": 13773,
+        "overlap": 14024,
         "rate_a": 1.6,
         "rate_b": 1.9,
         "jaccard": 0.9
@@ -158,23 +158,23 @@
       {
         "source_a": "Phishing Army",
         "source_b": "Phishing URL Blocklist (PhishTank and OpenPhish)",
-        "overlap": 10727,
-        "rate_a": 8.7,
-        "rate_b": 78.8,
-        "jaccard": 8.5
+        "overlap": 10620,
+        "rate_a": 8.6,
+        "rate_b": 79.4,
+        "jaccard": 8.4
       },
       {
         "source_a": "Phishing Army",
         "source_b": "HaGeZi's Ultimate Blocklist",
-        "overlap": 6199,
-        "rate_a": 5.0,
+        "overlap": 6057,
+        "rate_a": 4.9,
         "rate_b": 2.1,
         "jaccard": 1.5
       },
       {
         "source_a": "CHN: AdRules DNS List",
         "source_b": "HaGeZi's Threat Intelligence Feeds",
-        "overlap": 5614,
+        "overlap": 5639,
         "rate_a": 2.5,
         "rate_b": 0.6,
         "jaccard": 0.5
@@ -182,7 +182,7 @@
       {
         "source_a": "AdGuard DNS filter",
         "source_b": "HaGeZi's Threat Intelligence Feeds",
-        "overlap": 4316,
+        "overlap": 4348,
         "rate_a": 2.1,
         "rate_b": 0.5,
         "jaccard": 0.4
@@ -190,7 +190,7 @@
       {
         "source_a": "CHN: anti-AD",
         "source_b": "HaGeZi's Threat Intelligence Feeds",
-        "overlap": 3771,
+        "overlap": 3791,
         "rate_a": 3.7,
         "rate_b": 0.4,
         "jaccard": 0.4
@@ -198,23 +198,23 @@
       {
         "source_a": "HaGeZi's Threat Intelligence Feeds",
         "source_b": "OISD Blocklist Small",
-        "overlap": 3740,
+        "overlap": 3771,
         "rate_a": 0.4,
-        "rate_b": 5.4,
+        "rate_b": 5.5,
         "jaccard": 0.4
       },
       {
         "source_a": "Phishing URL Blocklist (PhishTank and OpenPhish)",
         "source_b": "HaGeZi's Threat Intelligence Feeds",
-        "overlap": 3139,
-        "rate_a": 23.1,
-        "rate_b": 0.4,
-        "jaccard": 0.4
+        "overlap": 3043,
+        "rate_a": 22.7,
+        "rate_b": 0.3,
+        "jaccard": 0.3
       },
       {
         "source_a": "Phishing URL Blocklist (PhishTank and OpenPhish)",
         "source_b": "HaGeZi's Ultimate Blocklist",
-        "overlap": 2121,
+        "overlap": 2094,
         "rate_a": 15.6,
         "rate_b": 0.7,
         "jaccard": 0.7
@@ -222,23 +222,23 @@
       {
         "source_a": "Malicious URL Blocklist (URLHaus)",
         "source_b": "HaGeZi's Ultimate Blocklist",
-        "overlap": 993,
-        "rate_a": 36.3,
+        "overlap": 984,
+        "rate_a": 35.9,
         "rate_b": 0.3,
         "jaccard": 0.3
       },
       {
         "source_a": "Malicious URL Blocklist (URLHaus)",
         "source_b": "HaGeZi's Threat Intelligence Feeds",
-        "overlap": 952,
-        "rate_a": 34.8,
+        "overlap": 942,
+        "rate_a": 34.4,
         "rate_b": 0.1,
         "jaccard": 0.1
       },
       {
         "source_a": "HaGeZi's Gambling Blocklist",
         "source_b": "HaGeZi's Ultimate Blocklist",
-        "overlap": 915,
+        "overlap": 925,
         "rate_a": 0.1,
         "rate_b": 0.3,
         "jaccard": 0.1
@@ -246,7 +246,7 @@
       {
         "source_a": "Scam Blocklist by DurableNapkin",
         "source_b": "CHN: AdRules DNS List",
-        "overlap": 899,
+        "overlap": 900,
         "rate_a": 99.2,
         "rate_b": 0.4,
         "jaccard": 0.4
@@ -255,16 +255,16 @@
         "source_a": "Scam Blocklist by DurableNapkin",
         "source_b": "HaGeZi's Threat Intelligence Feeds",
         "overlap": 788,
-        "rate_a": 87.0,
+        "rate_a": 86.9,
         "rate_b": 0.1,
         "jaccard": 0.1
       },
       {
         "source_a": "HaGeZi's Ultimate Blocklist",
         "source_b": "AWAvenue Ads Rule",
-        "overlap": 714,
+        "overlap": 713,
         "rate_a": 0.2,
-        "rate_b": 95.8,
+        "rate_b": 95.7,
         "jaccard": 0.2
       },
       {
@@ -286,8 +286,8 @@
       {
         "source_a": "Malicious URL Blocklist (URLHaus)",
         "source_b": "CHN: anti-AD",
-        "overlap": 587,
-        "rate_a": 21.5,
+        "overlap": 581,
+        "rate_a": 21.2,
         "rate_b": 0.6,
         "jaccard": 0.6
       },
@@ -302,7 +302,7 @@
       {
         "source_a": "CHN: AdRules DNS List",
         "source_b": "HaGeZi's Gambling Blocklist",
-        "overlap": 391,
+        "overlap": 390,
         "rate_a": 0.2,
         "rate_b": 0.1,
         "jaccard": 0.0
@@ -318,15 +318,15 @@
       {
         "source_a": "Scam Blocklist by DurableNapkin",
         "source_b": "HaGeZi's Ultimate Blocklist",
-        "overlap": 346,
-        "rate_a": 38.2,
+        "overlap": 347,
+        "rate_a": 38.3,
         "rate_b": 0.1,
         "jaccard": 0.1
       },
       {
         "source_a": "AdGuard DNS filter",
         "source_b": "HaGeZi's Gambling Blocklist",
-        "overlap": 333,
+        "overlap": 332,
         "rate_a": 0.2,
         "rate_b": 0.0,
         "jaccard": 0.0
@@ -358,9 +358,9 @@
       {
         "source_a": "HaGeZi's Ultimate Blocklist",
         "source_b": "NoCoin Filter List",
-        "overlap": 133,
+        "overlap": 135,
         "rate_a": 0.0,
-        "rate_b": 49.4,
+        "rate_b": 50.2,
         "jaccard": 0.0
       },
       {
@@ -388,19 +388,19 @@
         "jaccard": 0.0
       },
       {
-        "source_a": "HaGeZi's Gambling Blocklist",
-        "source_b": "OISD Blocklist Small",
-        "overlap": 81,
-        "rate_a": 0.0,
-        "rate_b": 0.1,
-        "jaccard": 0.0
-      },
-      {
         "source_a": "CHN: AdRules DNS List",
         "source_b": "NoCoin Filter List",
         "overlap": 80,
         "rate_a": 0.0,
         "rate_b": 29.7,
+        "jaccard": 0.0
+      },
+      {
+        "source_a": "HaGeZi's Gambling Blocklist",
+        "source_b": "OISD Blocklist Small",
+        "overlap": 80,
+        "rate_a": 0.0,
+        "rate_b": 0.1,
         "jaccard": 0.0
       },
       {
@@ -484,6 +484,14 @@
         "jaccard": 0.0
       },
       {
+        "source_a": "Phishing Army",
+        "source_b": "HaGeZi's Gambling Blocklist",
+        "overlap": 27,
+        "rate_a": 0.0,
+        "rate_b": 0.0,
+        "jaccard": 0.0
+      },
+      {
         "source_a": "CHN: anti-AD",
         "source_b": "Phishing URL Blocklist (PhishTank and OpenPhish)",
         "overlap": 27,
@@ -505,14 +513,6 @@
         "overlap": 26,
         "rate_a": 0.0,
         "rate_b": 6.6,
-        "jaccard": 0.0
-      },
-      {
-        "source_a": "Phishing Army",
-        "source_b": "HaGeZi's Gambling Blocklist",
-        "overlap": 25,
-        "rate_a": 0.0,
-        "rate_b": 0.0,
         "jaccard": 0.0
       },
       {
@@ -612,18 +612,18 @@
         "jaccard": 0.0
       },
       {
-        "source_a": "Scam Blocklist by DurableNapkin",
-        "source_b": "Phishing Army",
-        "overlap": 7,
-        "rate_a": 0.8,
+        "source_a": "Malicious URL Blocklist (URLHaus)",
+        "source_b": "CHN: AdRules DNS List",
+        "overlap": 8,
+        "rate_a": 0.3,
         "rate_b": 0.0,
         "jaccard": 0.0
       },
       {
-        "source_a": "Malicious URL Blocklist (URLHaus)",
-        "source_b": "CHN: AdRules DNS List",
+        "source_a": "Scam Blocklist by DurableNapkin",
+        "source_b": "Phishing Army",
         "overlap": 7,
-        "rate_a": 0.3,
+        "rate_a": 0.8,
         "rate_b": 0.0,
         "jaccard": 0.0
       },
@@ -641,6 +641,14 @@
         "overlap": 5,
         "rate_a": 0.0,
         "rate_b": 1.1,
+        "jaccard": 0.0
+      },
+      {
+        "source_a": "AdGuard DNS filter",
+        "source_b": "Malicious URL Blocklist (URLHaus)",
+        "overlap": 4,
+        "rate_a": 0.0,
+        "rate_b": 0.1,
         "jaccard": 0.0
       },
       {
@@ -676,11 +684,11 @@
         "jaccard": 0.0
       },
       {
-        "source_a": "AdGuard DNS filter",
-        "source_b": "Malicious URL Blocklist (URLHaus)",
+        "source_a": "Malicious URL Blocklist (URLHaus)",
+        "source_b": "OISD Blocklist Small",
         "overlap": 3,
-        "rate_a": 0.0,
-        "rate_b": 0.1,
+        "rate_a": 0.1,
+        "rate_b": 0.0,
         "jaccard": 0.0
       },
       {
@@ -706,14 +714,6 @@
         "rate_a": 0.2,
         "rate_b": 0.1,
         "jaccard": 0.1
-      },
-      {
-        "source_a": "Malicious URL Blocklist (URLHaus)",
-        "source_b": "OISD Blocklist Small",
-        "overlap": 2,
-        "rate_a": 0.1,
-        "rate_b": 0.0,
-        "jaccard": 0.0
       },
       {
         "source_a": "Phishing URL Blocklist (PhishTank and OpenPhish)",
@@ -781,18 +781,18 @@
       }
     ],
     "source_effective": {
-      "HaGeZi's Threat Intelligence Feeds": 871787,
-      "HaGeZi's Gambling Blocklist": 734134,
-      "HaGeZi's Ultimate Blocklist": 290873,
-      "CHN: AdRules DNS List": 226337,
-      "AdGuard DNS filter": 206177,
-      "Phishing Army": 123501,
+      "HaGeZi's Threat Intelligence Feeds": 870197,
+      "HaGeZi's Gambling Blocklist": 742205,
+      "HaGeZi's Ultimate Blocklist": 292472,
+      "CHN: AdRules DNS List": 226631,
+      "AdGuard DNS filter": 206571,
+      "Phishing Army": 122928,
       "CHN: anti-AD": 103308,
-      "OISD Blocklist Small": 68966,
-      "Phishing URL Blocklist (PhishTank and OpenPhish)": 13610,
-      "Malicious URL Blocklist (URLHaus)": 2734,
+      "OISD Blocklist Small": 68920,
+      "Phishing URL Blocklist (PhishTank and OpenPhish)": 13383,
+      "Malicious URL Blocklist (URLHaus)": 2740,
       "ShadowWhisperer's Dating List": 1465,
-      "Scam Blocklist by DurableNapkin": 906,
+      "Scam Blocklist by DurableNapkin": 907,
       "AWAvenue Ads Rule": 745,
       "Stalkerware Indicators List": 464,
       "HaGeZi's Windows/Office Tracker Blocklist": 393,
@@ -820,18 +820,18 @@
         "HaGeZi's DNS Rebind Protection"
       ],
       "effective": {
-        "HaGeZi's Threat Intelligence Feeds": 871787,
-        "HaGeZi's Gambling Blocklist": 734134,
-        "HaGeZi's Ultimate Blocklist": 290873,
-        "CHN: AdRules DNS List": 226337,
-        "AdGuard DNS filter": 206177,
-        "Phishing Army": 123501,
+        "HaGeZi's Threat Intelligence Feeds": 870197,
+        "HaGeZi's Gambling Blocklist": 742205,
+        "HaGeZi's Ultimate Blocklist": 292472,
+        "CHN: AdRules DNS List": 226631,
+        "AdGuard DNS filter": 206571,
+        "Phishing Army": 122928,
         "CHN: anti-AD": 103308,
-        "OISD Blocklist Small": 68966,
-        "Phishing URL Blocklist (PhishTank and OpenPhish)": 13610,
-        "Malicious URL Blocklist (URLHaus)": 2734,
+        "OISD Blocklist Small": 68920,
+        "Phishing URL Blocklist (PhishTank and OpenPhish)": 13383,
+        "Malicious URL Blocklist (URLHaus)": 2740,
         "ShadowWhisperer's Dating List": 1465,
-        "Scam Blocklist by DurableNapkin": 906,
+        "Scam Blocklist by DurableNapkin": 907,
         "AWAvenue Ads Rule": 745,
         "Stalkerware Indicators List": 464,
         "HaGeZi's Windows/Office Tracker Blocklist": 393,
@@ -841,7 +841,7 @@
       "cells": {
         "CHN: AdRules DNS List": {
           "AdGuard DNS filter": {
-            "overlap": 193650,
+            "overlap": 193948,
             "jaccard": 81.1,
             "rate_a": 85.6,
             "rate_b": 93.9
@@ -849,17 +849,17 @@
           "CHN: anti-AD": {
             "overlap": 89585,
             "jaccard": 37.3,
-            "rate_a": 39.6,
+            "rate_a": 39.5,
             "rate_b": 86.7
           },
           "OISD Blocklist Small": {
-            "overlap": 64989,
-            "jaccard": 28.2,
+            "overlap": 65120,
+            "jaccard": 28.3,
             "rate_a": 28.7,
-            "rate_b": 94.2
+            "rate_b": 94.5
           },
           "Scam Blocklist by DurableNapkin": {
-            "overlap": 899,
+            "overlap": 900,
             "jaccard": 0.4,
             "rate_a": 0.4,
             "rate_b": 99.2
@@ -901,7 +901,7 @@
             "rate_b": 0.2
           },
           "Malicious URL Blocklist (URLHaus)": {
-            "overlap": 7,
+            "overlap": 8,
             "jaccard": 0.0,
             "rate_a": 0.0,
             "rate_b": 0.3
@@ -915,52 +915,52 @@
         },
         "HaGeZi's Ultimate Blocklist": {
           "CHN: AdRules DNS List": {
-            "overlap": 90928,
-            "jaccard": 21.3,
-            "rate_a": 31.3,
-            "rate_b": 40.2
+            "overlap": 90876,
+            "jaccard": 21.2,
+            "rate_a": 31.1,
+            "rate_b": 40.1
           },
           "AdGuard DNS filter": {
-            "overlap": 86054,
+            "overlap": 86205,
             "jaccard": 20.9,
-            "rate_a": 29.6,
+            "rate_a": 29.5,
             "rate_b": 41.7
           },
           "CHN: anti-AD": {
-            "overlap": 63902,
-            "jaccard": 19.3,
-            "rate_a": 22.0,
-            "rate_b": 61.9
+            "overlap": 63753,
+            "jaccard": 19.2,
+            "rate_a": 21.8,
+            "rate_b": 61.7
           },
           "OISD Blocklist Small": {
-            "overlap": 60368,
-            "jaccard": 20.2,
-            "rate_a": 20.8,
+            "overlap": 60322,
+            "jaccard": 20.0,
+            "rate_a": 20.6,
             "rate_b": 87.5
           },
           "Phishing Army": {
-            "overlap": 6199,
+            "overlap": 6057,
             "jaccard": 1.5,
             "rate_a": 2.1,
-            "rate_b": 5.0
+            "rate_b": 4.9
           },
           "Phishing URL Blocklist (PhishTank and OpenPhish)": {
-            "overlap": 2121,
+            "overlap": 2094,
             "jaccard": 0.7,
             "rate_a": 0.7,
             "rate_b": 15.6
           },
           "Malicious URL Blocklist (URLHaus)": {
-            "overlap": 993,
+            "overlap": 984,
             "jaccard": 0.3,
             "rate_a": 0.3,
-            "rate_b": 36.3
+            "rate_b": 35.9
           },
           "AWAvenue Ads Rule": {
-            "overlap": 714,
+            "overlap": 713,
             "jaccard": 0.2,
             "rate_a": 0.2,
-            "rate_b": 95.8
+            "rate_b": 95.7
           },
           "HaGeZi's Windows/Office Tracker Blocklist": {
             "overlap": 388,
@@ -969,16 +969,16 @@
             "rate_b": 98.7
           },
           "Scam Blocklist by DurableNapkin": {
-            "overlap": 346,
+            "overlap": 347,
             "jaccard": 0.1,
             "rate_a": 0.1,
-            "rate_b": 38.2
+            "rate_b": 38.3
           },
           "NoCoin Filter List": {
-            "overlap": 133,
+            "overlap": 135,
             "jaccard": 0.0,
             "rate_a": 0.0,
-            "rate_b": 49.4
+            "rate_b": 50.2
           },
           "ShadowWhisperer's Dating List": {
             "overlap": 87,
@@ -995,16 +995,16 @@
         },
         "AdGuard DNS filter": {
           "CHN: anti-AD": {
-            "overlap": 79655,
-            "jaccard": 34.7,
+            "overlap": 79654,
+            "jaccard": 34.6,
             "rate_a": 38.6,
             "rate_b": 77.1
           },
           "OISD Blocklist Small": {
-            "overlap": 64433,
+            "overlap": 64564,
             "jaccard": 30.6,
             "rate_a": 31.3,
-            "rate_b": 93.4
+            "rate_b": 93.7
           },
           "AWAvenue Ads Rule": {
             "overlap": 248,
@@ -1049,7 +1049,7 @@
             "rate_b": 0.0
           },
           "Malicious URL Blocklist (URLHaus)": {
-            "overlap": 3,
+            "overlap": 4,
             "jaccard": 0.0,
             "rate_a": 0.0,
             "rate_b": 0.1
@@ -1063,64 +1063,64 @@
         },
         "HaGeZi's Threat Intelligence Feeds": {
           "Phishing Army": {
-            "overlap": 58224,
-            "jaccard": 6.2,
-            "rate_a": 6.7,
-            "rate_b": 47.1
+            "overlap": 57224,
+            "jaccard": 6.1,
+            "rate_a": 6.6,
+            "rate_b": 46.6
           },
           "HaGeZi's Ultimate Blocklist": {
-            "overlap": 40920,
+            "overlap": 40717,
             "jaccard": 3.6,
             "rate_a": 4.7,
-            "rate_b": 14.1
+            "rate_b": 13.9
           },
           "HaGeZi's Gambling Blocklist": {
-            "overlap": 13773,
+            "overlap": 14024,
             "jaccard": 0.9,
             "rate_a": 1.6,
             "rate_b": 1.9
           },
           "CHN: AdRules DNS List": {
-            "overlap": 5614,
+            "overlap": 5639,
             "jaccard": 0.5,
             "rate_a": 0.6,
             "rate_b": 2.5
           },
           "AdGuard DNS filter": {
-            "overlap": 4316,
+            "overlap": 4348,
             "jaccard": 0.4,
             "rate_a": 0.5,
             "rate_b": 2.1
           },
           "CHN: anti-AD": {
-            "overlap": 3771,
+            "overlap": 3791,
             "jaccard": 0.4,
             "rate_a": 0.4,
             "rate_b": 3.7
           },
           "OISD Blocklist Small": {
-            "overlap": 3740,
+            "overlap": 3771,
             "jaccard": 0.4,
             "rate_a": 0.4,
-            "rate_b": 5.4
+            "rate_b": 5.5
           },
           "Phishing URL Blocklist (PhishTank and OpenPhish)": {
-            "overlap": 3139,
-            "jaccard": 0.4,
-            "rate_a": 0.4,
-            "rate_b": 23.1
+            "overlap": 3043,
+            "jaccard": 0.3,
+            "rate_a": 0.3,
+            "rate_b": 22.7
           },
           "Malicious URL Blocklist (URLHaus)": {
-            "overlap": 952,
+            "overlap": 942,
             "jaccard": 0.1,
             "rate_a": 0.1,
-            "rate_b": 34.8
+            "rate_b": 34.4
           },
           "Scam Blocklist by DurableNapkin": {
             "overlap": 788,
             "jaccard": 0.1,
             "rate_a": 0.1,
-            "rate_b": 87.0
+            "rate_b": 86.9
           },
           "Stalkerware Indicators List": {
             "overlap": 254,
@@ -1143,10 +1143,10 @@
         },
         "CHN: anti-AD": {
           "OISD Blocklist Small": {
-            "overlap": 44385,
+            "overlap": 44342,
             "jaccard": 34.7,
-            "rate_a": 43.0,
-            "rate_b": 64.4
+            "rate_a": 42.9,
+            "rate_b": 64.3
           },
           "AWAvenue Ads Rule": {
             "overlap": 711,
@@ -1155,10 +1155,10 @@
             "rate_b": 95.4
           },
           "Malicious URL Blocklist (URLHaus)": {
-            "overlap": 587,
+            "overlap": 581,
             "jaccard": 0.6,
             "rate_a": 0.6,
-            "rate_b": 21.5
+            "rate_b": 21.2
           },
           "NoCoin Filter List": {
             "overlap": 258,
@@ -1199,10 +1199,10 @@
         },
         "Phishing Army": {
           "Phishing URL Blocklist (PhishTank and OpenPhish)": {
-            "overlap": 10727,
-            "jaccard": 8.5,
-            "rate_a": 8.7,
-            "rate_b": 78.8
+            "overlap": 10620,
+            "jaccard": 8.4,
+            "rate_a": 8.6,
+            "rate_b": 79.4
           },
           "CHN: anti-AD": {
             "overlap": 12,
@@ -1231,19 +1231,19 @@
         },
         "HaGeZi's Gambling Blocklist": {
           "HaGeZi's Ultimate Blocklist": {
-            "overlap": 915,
+            "overlap": 925,
             "jaccard": 0.1,
             "rate_a": 0.1,
             "rate_b": 0.3
           },
           "CHN: AdRules DNS List": {
-            "overlap": 391,
+            "overlap": 390,
             "jaccard": 0.0,
             "rate_a": 0.1,
             "rate_b": 0.2
           },
           "AdGuard DNS filter": {
-            "overlap": 333,
+            "overlap": 332,
             "jaccard": 0.0,
             "rate_a": 0.0,
             "rate_b": 0.2
@@ -1255,13 +1255,13 @@
             "rate_b": 0.1
           },
           "OISD Blocklist Small": {
-            "overlap": 81,
+            "overlap": 80,
             "jaccard": 0.0,
             "rate_a": 0.0,
             "rate_b": 0.1
           },
           "Phishing Army": {
-            "overlap": 25,
+            "overlap": 27,
             "jaccard": 0.0,
             "rate_a": 0.0,
             "rate_b": 0.0
@@ -1323,7 +1323,7 @@
             "rate_b": 1.4
           },
           "Malicious URL Blocklist (URLHaus)": {
-            "overlap": 2,
+            "overlap": 3,
             "jaccard": 0.0,
             "rate_a": 0.0,
             "rate_b": 0.1
@@ -1418,17 +1418,17 @@
     "added": 0,
     "removed": 0
   },
-  "elapsed_seconds": 84.456,
+  "elapsed_seconds": 29.452,
   "stage_timings": {
-    "fetch": 19.737853,
-    "badfilter": 0.072993,
-    "aggregation": 4.456669,
-    "conflict": 1.441056,
-    "sort": 1.30802,
+    "fetch": 17.060756,
+    "badfilter": 0.067343,
+    "aggregation": 3.750426,
+    "conflict": 1.051389,
+    "sort": 1.202243,
     "rejudge": 6e-06,
-    "stats": 6.223522,
-    "audit": 50.155806,
+    "stats": 4.899312,
+    "audit": 0.650582,
     "diff": 2e-06,
-    "content_version": 0.974531
+    "content_version": 0.688888
   }
 }
