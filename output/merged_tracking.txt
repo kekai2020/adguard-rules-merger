@@ -1,7 +1,7 @@
 ! Title: Merged tracking filter
 ! Category: tracking
-! Version: bcc5d3634df6-tracking
-! Rules: 393
+! Version: 87eb6bfe048a-tracking
+! Rules: 391
 !
 ||a-ring-fallback.msedge.net^
 ||a-ring.msedge.net^
@@ -219,7 +219,6 @@
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
-||measure.office.net.intern.schreinereistumpf.de^
 ||measure.office.net.wifi.microdoc.com^
 ||mobileads.msn.com^
 ||mobileleads.msn.com^
@@ -232,7 +231,6 @@
 ||nexxtv-events.servicebus.windows.net^
 ||noc-visio-telemetry.officeapps.live.com^
 ||o.xbox.com^
-||o365diagtelemetry.trafficmanager.net^
 ||oca.microsoft.com^
 ||office-events-data.trafficmanager.net^
 ||oms-analytics.trafficmanager.net^
