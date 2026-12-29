@@ -1,6 +1,6 @@
 ! Title: AdGuard Rules Merger — Whitelist (safe / 其他)
-! Count: 188
-! Version: 2f94adc96c3a
+! Count: 187
+! Version: 9e34c352049d
 @@||3gppnetwork.org^
 @@||a.sellpoint.net^
 @@||ac.ebis.ne.jp^
@@ -76,7 +76,6 @@
 @@||go.adjust.com^
 @@||go.scorptec.com.au^
 @@||grp07.ias.rakuten.co.jp^
-@@||hash.cymru.com^
 @@||hb.afl.rakuten.co.jp^
 @@||health.halodoc.com^
 @@||hidive.com^

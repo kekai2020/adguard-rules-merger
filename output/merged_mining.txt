@@ -1,7 +1,7 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: 9825224e78d8-mining
-! Rules: 216
+! Version: 88240d5d1817-mining
+! Rules: 215
 !
 ||1q2w3.fun^
 ||adless.io^
@@ -60,7 +60,6 @@
 ||coinpirate.cf^
 ||coinpot.co^
 ||coinrail.io^
-||contaboserver.net^
 ||cryptaloot.pro^
 ||crypto-loot.com^
 ||cryptobara.com^
