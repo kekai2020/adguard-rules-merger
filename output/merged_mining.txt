@@ -1,9 +1,10 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: 40071e254948-mining
+! Version: 698a42a1a073-mining
 ! Rules: 215
 !
 ||1q2w3.fun^
+||2miners.com^
 ||adless.io^
 ||aeros01.tk^
 ||aeros02.tk^
@@ -40,7 +41,6 @@
 ||bmnr.pw^
 ||bmst.pw^
 ||brominer.com^
-||browsermine.com^
 ||cashbeet.com^
 ||cfcdist.loan^
 ||clgserv.pro^
