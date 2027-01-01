@@ -1,7 +1,7 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: 698a42a1a073-mining
-! Rules: 215
+! Version: c32810acb2e5-mining
+! Rules: 209
 !
 ||1q2w3.fun^
 ||2miners.com^
@@ -45,7 +45,6 @@
 ||cfcdist.loan^
 ||clgserv.pro^
 ||cloud-miner.de^
-||cloud-miner.eu^
 ||cloudcdn.gdn^
 ||cloudcoins.co^
 ||cloudflane.com^
@@ -60,7 +59,6 @@
 ||coinpirate.cf^
 ||coinpot.co^
 ||coinrail.io^
-||cryptaloot.pro^
 ||crypto-loot.com^
 ||cryptobara.com^
 ||dark-utilities.me^
@@ -71,7 +69,6 @@
 ||de-nis-ner-mi-5.info^
 ||depttake.ga^
 ||devphp.org.ua^
-||drawpad.org^
 ||dronml.ml^
 ||estream.xyz^
 ||eth-pocket.com^
@@ -140,7 +137,6 @@
 ||mxcdn1.now.sh^
 ||mxcdn2.now.sh^
 ||my.domain^
-||nablabee.com^
 ||nahnoji.cz^
 ||nametraff.com^
 ||nathetsof.com^
@@ -158,7 +154,6 @@
 ||offerreality.com^
 ||ogrid.org^
 ||okeyletsgo.ml^
-||pampopholf.com^
 ||panelsave.com^
 ||panger-top.click^
 ||papoto.com^
@@ -194,7 +189,6 @@
 ||sxcdn5.herokuapp.com^
 ||sxcdn6.now.sh^
 ||techniservinc.com^
-||tercabilis.info^
 ||terorie.com^
 ||thewhizmarketing.com^
 ||thewise.com^
