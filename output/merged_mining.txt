@@ -1,7 +1,7 @@
 ! Title: Merged mining filter
 ! Category: mining
-! Version: c32810acb2e5-mining
-! Rules: 209
+! Version: 45aa7c0c9fb9-mining
+! Rules: 208
 !
 ||1q2w3.fun^
 ||2miners.com^
@@ -94,7 +94,6 @@
 ||ghmproperties.com^
 ||goldoffer.online^
 ||gxbrowser.net^
-||hashing.win^
 ||hhb123.tk^
 ||hide.ovh^
 ||hostingcloud.trade^
